@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>myhome — קניון עיצוב הבית, הדמיות ושינויי דיירים</title>
+    <meta name="description" content="myhome: קניון עיצוב הבית לדירות חדשות מקבלן ודירות בשיפוץ — הדמיה אדריכלית מסקיצה או תמונה תוך שמירה על חלונות, דלתות ותאורה, סטים לפי תקציב, מלאי עדכני ומעקב קבלנים." />
+    <meta property="og:title" content="myhome — קניון עיצוב הבית, הדמיות ושינויי דיירים" />
+    <meta property="og:description" content="קניון עיצוב הבית לדירות חדשות מקבלן ודירות בשיפוץ עם הדמיית חללים, רכש מחנויות, מלאי ביתי ופורטל קבלנים." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700&family=Heebo:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('myhome_theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#FFFCF8] text-[#1F2422] antialiased transition-colors duration-200 selection:bg-[#0F7A5C] selection:text-white dark:bg-[#0C1210] dark:text-[#EDF4F0]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

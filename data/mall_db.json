@@ -1,0 +1,2770 @@
+{
+  "stores": [
+    {
+      "id": "store-carpentry",
+      "name": "נגריית הגליל",
+      "specialty": "מטבחים, ארונות קיר ונגרות אדריכלית",
+      "floorZone": "אולם צפון · קומה 1",
+      "leadDesigner": "יעל ברקאי",
+      "description": "ייצור מטבחים בהתאמה אישית למפרט קבלן ולשיפוצי עומק, חזיתות פורניר אלון ושלייפלק.",
+      "category": "מטבחים ונגרות"
+    },
+    {
+      "id": "store-stone",
+      "name": "אבן ושיש צור",
+      "specialty": "ריצוף, גרניט פורצלן, אבן טבעית וחיפויים",
+      "floorZone": "אולם מרכז · קומה קרקע",
+      "leadDesigner": "איתן שרון",
+      "description": "אריחי אבן גיר, טרוורטין טבעי וגרניט פורצלן בפורמט גדול כולל התאמה למפרטי רטיבות.",
+      "category": "ריצוף וחיפוי"
+    },
+    {
+      "id": "store-furniture",
+      "name": "אולפן ריהוט נווה",
+      "specialty": "ספות מודולריות, פינות אוכל וכורסאות",
+      "floorZone": "גלריה מערבית · קומה 2",
+      "leadDesigner": "נועה מילר",
+      "description": "ריהוט סלון ואירוח בקווים נקיים, בדי פשתן ובוקלה רחיצים ועץ מלא מוסמך.",
+      "category": "ריהוט וחדרי שינה"
+    },
+    {
+      "id": "store-lighting",
+      "name": "אור וצל תאורה",
+      "specialty": "גופי תאורה אדריכליים, פסי צבירה ותאורה חמה",
+      "floorZone": "אגף דרום · קומה 1",
+      "leadDesigner": "עידו כספי",
+      "description": "תכנון פוטומטרי מותאם כיווני אוויר ושמש, גופי פליז מוברש ותאורת לד לינארית.",
+      "category": "תאורה"
+    },
+    {
+      "id": "store-openings",
+      "name": "מסגרות אור וחלון",
+      "specialty": "דלתות פנים בקו אפס ופרופילי אלומיניום",
+      "floorZone": "אולם צפון · קומה קרקע",
+      "leadDesigner": "גיא תמיר",
+      "description": "דלתות פנים אקוסטיות, חלונות מבודדים ופרופילי בלגי דקים השומרים על מפתחי האור.",
+      "category": "דלתות וחלונות"
+    },
+    {
+      "id": "store-furniture-wood",
+      "name": "מלאכת עץ ואלון",
+      "specialty": "ריהוט חדר שינה, מיטות עץ מלא ושידות צד",
+      "floorZone": "גלריה מזרחית · קומה 2",
+      "leadDesigner": "ליאת דורון",
+      "description": "ייצור בוטיק של מיטות זוגיות, שידות לילה וקונסולות מעץ אלון ואגוז אמריקאי בגימור שמן טבעי.",
+      "category": "ריהוט וחדרי שינה"
+    },
+    {
+      "id": "store-furniture-nordic",
+      "name": "סקנדי ליין רהיטים",
+      "specialty": "כיסאות אוכל, שרפרפי בר וספות דו-מושביות",
+      "floorZone": "גלריה צפונית · קומה 2",
+      "leadDesigner": "אורי פלד",
+      "description": "קולקציית ריהוט סקנדינבי קל-משקל בקווים אורגניים, בדים רחיצים ועץ מילה בהיר.",
+      "category": "ריהוט וחדרי שינה"
+    },
+    {
+      "id": "store-floor-parquet",
+      "name": "פרקט וחיפוי הצפון",
+      "specialty": "פרקט עץ תלת-שכבתי, פישבון ודק פנים",
+      "floorZone": "אולם דרום · קומה קרקע",
+      "leadDesigner": "תומר אלון",
+      "description": "לוחות פרקט אלון מעושן וטבעי בעובי 14 מ\"מ, מותאמים לחימום תת-רצפתי ולשיפוצים מהירים.",
+      "category": "ריצוף וחיפוי"
+    },
+    {
+      "id": "store-floor-ceramic",
+      "name": "אריחי ארץ ושיש",
+      "specialty": "פורצלן ספרדי, לוחות מיקרוצמנט ואריחי חוץ",
+      "floorZone": "אולם מזרח · קומה קרקע",
+      "leadDesigner": "שירה כהן-לוי",
+      "description": "ייבוא בלעדי של אריחים מדוקקים 120×260, דמוי בטון אדריכלי ואריחי מרפסת מונעי החלקה.",
+      "category": "ריצוף וחיפוי"
+    },
+    {
+      "id": "store-kitchen-aroma",
+      "name": "מטבחי אבן וגפן",
+      "specialty": "מטבחי בוטיק, חזיתות פולימר ומשטחי קוורץ",
+      "floorZone": "שדרת המטבחים · קומה 1",
+      "leadDesigner": "תמר לוינסון",
+      "description": "תכנון מטבחים בגוונים טבעיים של מרווה, אבן ושמנת בשילוב משטחי קוורץ עמידים ופרזול שקט.",
+      "category": "מטבחים ונגרות"
+    },
+    {
+      "id": "store-kitchen-forma",
+      "name": "פורמה מטבחים (Forma)",
+      "specialty": "מטבחים איטלקיים בקו אפס, ננו-לאמינט ואינטגרלים",
+      "floorZone": "שדרת המטבחים · קומה 1",
+      "leadDesigner": "אדר׳ גלעד שטיין",
+      "description": "מערכות מטבח מודרניות בקו נקי עם חזיתות ננו דוחות טביעות אצבע וארונות מזווה גבוהים.",
+      "category": "מטבחים ונגרות"
+    },
+    {
+      "id": "store-kitchen-shaked",
+      "name": "מטבחי שקד ומסורת",
+      "specialty": "מטבחי עץ מלא, כפרי-מודרני ואיי אירוח משפחתיים",
+      "floorZone": "אולם מערב · קומה 1",
+      "leadDesigner": "רותם אברהמי",
+      "description": "ייצור מטבחי עץ אלון ושכבות צבע אטום בעבודת נגרות מדויקת, כולל איי בוצ׳ר לאירוח.",
+      "category": "מטבחים ונגרות"
+    },
+    {
+      "id": "store-kitchen-modula",
+      "name": "מודולה מטבחי קבלן+",
+      "specialty": "התאמת מטבחי קבלן, שדרוג חזיתות ומגירות שלג",
+      "floorZone": "אגף דרום · קומה 1",
+      "leadDesigner": "יובל כרמי",
+      "description": "חבילות שדרוג ייעודיות לדירות חדשות מקבלן תוך ניצול תשתיות המים, הגז והחשמל הקיימות.",
+      "category": "מטבחים ונגרות"
+    },
+    {
+      "id": "store-ikea",
+      "name": "איקאה (IKEA)",
+      "category": "רשתות וכל-בו לבית",
+      "specialty": "ריהוט מודולרי, מערכות מטבח METOD, ארונות PAX ותאורה",
+      "floorZone": "מתחם העיצוב המערבי · קומה 1–2",
+      "leadDesigner": "צוות תכנון איקאה לדיירים",
+      "description": "פתרונות ריהוט ואחסון חכמים בעיצוב שוודי, מערכות מטבח מודולריות ואבזור מלא לדירות קבלן ושיפוץ בתקציב נגיש."
+    },
+    {
+      "id": "store-betili",
+      "name": "ביתילי (Betili)",
+      "category": "ריהוט וחדרי שינה",
+      "specialty": "ספות אירוח, פינות אוכל, שולחנות סלון וכורסאות מעצבים",
+      "floorZone": "גלריה מרכזית · קומה 2",
+      "leadDesigner": "דפנה הרפז",
+      "description": "רשת הריהוט ועיצוב הבית המובילה בישראל, עם ספות מרופדות בהתאמה אישית ופינות אוכל מעץ אלון מלא."
+    },
+    {
+      "id": "store-negev",
+      "name": "נגב קרמיקה (Negev)",
+      "category": "ריצוף וחיפוי",
+      "specialty": "גרניט פורצלן, אריחים גדולים, פרקטים וחיפויי קיר",
+      "floorZone": "היכל הריצוף הראשי · קומה קרקע",
+      "leadDesigner": "אדר׳ ניר שגיא",
+      "description": "הרשת הגדולה בישראל לריצוף וחיפוי פנים וחוץ, אריחי פורצלן בפורמט ענק ופרקטים אירופאים למפרטי קבלנים."
+    },
+    {
+      "id": "store-regba",
+      "name": "מטבחי רגבה (Regba)",
+      "category": "מטבחים ונגרות",
+      "specialty": "מטבחים ישראלים בהתאמה אישית לדירות קבלן ושיפוץ",
+      "floorZone": "שדרת המטבחים · קומה 1",
+      "leadDesigner": "שני אברמוביץ׳",
+      "description": "רשת המטבחים הוותיקה והמובילה בישראל — תכנון הנדסי מדויק של מטבחי קו אפס ואיים עם אחריות מלאה."
+    },
+    {
+      "id": "store-machsanei-teura",
+      "name": "מחסני תאורה",
+      "category": "תאורה",
+      "specialty": "גופי תאורה תלויים, תאורה שקועה, פסי צבירה ומנורות רצפה",
+      "floorZone": "אגף התאורה הדרומי · קומה 1",
+      "leadDesigner": "רונן גלבוע",
+      "description": "הרשת הארצית הגדולה בישראל לפתרונות תאורה לבית — גופי לד אדריכליים, נברשות פליז ותאורה טכנית."
+    },
+    {
+      "id": "store-ace",
+      "name": "אייס (ACE)",
+      "category": "רשתות וכל-בו לבית",
+      "specialty": "דלתות פנים, ארונות שירות, מדפי אחסון ופתרונות DIY",
+      "floorZone": "אולם הצפון · קומה קרקע",
+      "leadDesigner": "אסף מלמד",
+      "description": "רשת עיצוב הבית והאחסון הארצית: דלתות פנים בקו נקי, מערכות מדפים, ארונות שירות וחיפויי קיר באספקה מיידית."
+    },
+    {
+      "id": "store-zara-home",
+      "name": "זארה הום (Zara Home)",
+      "category": "רשתות וכל-בו לבית",
+      "specialty": "שטיחי צמר ויוטה, שולחנות צד מעץ טבעי ומנורות אווירה",
+      "floorZone": "בוטיק העיצוב הבינלאומי · קומה 2",
+      "leadDesigner": "קורין אלמוג",
+      "description": "רשת הלייף-סטייל הבינלאומית לטקסטיל טבעי, שטיחים ארוגים, תאורת שולחן וריהוט משלים במראה על-זמני."
+    },
+    {
+      "id": "store-aminach",
+      "name": "עמינח סנטר (Aminach)",
+      "category": "ריהוט וחדרי שינה",
+      "specialty": "מיטות זוגיות מרופדות, חדרי שינה וארגזי מצעים",
+      "floorZone": "מתחם השינה המזרחי · קומה 2",
+      "leadDesigner": "מיכל בר-און",
+      "description": "רשת השינה הגדולה בישראל — מיטות מרופדות בעיצוב מודרני עם ארגז מצעים פנאומטי ומזרנים אורתופדיים."
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-sofa-linen",
+      "sku": "NV-SF-401",
+      "name": "ספת פשתן מודולרית 3 מושבים",
+      "storeId": "store-furniture",
+      "storeName": "אולפן ריהוט נווה",
+      "category": "ריהוט",
+      "price": 11800,
+      "unit": "יחידה",
+      "stock": 9,
+      "leadTimeDays": 14,
+      "dimensions": "260×102×78 ס\"מ",
+      "material": "פשתן בלגי ועץ אלון מלא",
+      "colorHex": "#E5DFD3",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "imageUrl": "/src/assets/images/set_mediterranean_stone_1796038260009.jpg",
+      "description": "ספה עמוקה עם כיסויים נשלפים ורגלי אלון סמויות, מותאמת למעבר נוח ליד יציאה למרפסת.",
+      "comparisonGroup": "cmp-sofa-linen",
+      "comparisonLabel": "ספת פשתן מודולרית 3 מושבים"
+    },
+    {
+      "id": "prod-table-oak",
+      "sku": "NV-DN-210",
+      "name": "שולחן אוכל אלון בהיר 6 סועדים",
+      "storeId": "store-furniture",
+      "storeName": "אולפן ריהוט נווה",
+      "category": "ריהוט",
+      "price": 7400,
+      "unit": "יחידה",
+      "stock": 6,
+      "leadTimeDays": 18,
+      "dimensions": "200×95×75 ס\"מ",
+      "material": "אלון אירופאי מלא בלכה מט",
+      "colorHex": "#C9A87C",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "imageUrl": "/src/assets/images/set_scandinavian_light_1796038259670.jpg",
+      "description": "שולחן פינת אוכל בקו נקי עם רגליים משופעות ופלטה עמידה ללחות וכתמים.",
+      "comparisonGroup": "cmp-dining-oak",
+      "comparisonLabel": "שולחן אוכל אלון מלא 6 סועדים"
+    },
+    {
+      "id": "prod-chair-boucle",
+      "sku": "NV-CH-118",
+      "name": "כורסת בוקלה פיסולית",
+      "storeId": "store-furniture",
+      "storeName": "אולפן ריהוט נווה",
+      "category": "ריהוט",
+      "price": 3900,
+      "unit": "יחידה",
+      "stock": 14,
+      "leadTimeDays": 7,
+      "dimensions": "82×80×74 ס\"מ",
+      "material": "בד בוקלה שמנת",
+      "colorHex": "#F2EFE9",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "description": "כורסת ישיבה קומפקטית המשלימה פינת קריאה מוארת לצד חלון הסלון."
+    },
+    {
+      "id": "prod-coffee-travertine",
+      "sku": "TZ-CT-302",
+      "name": "שולחן סלון טרוורטין מלוטש מט",
+      "storeId": "store-stone",
+      "storeName": "אבן ושיש צור",
+      "category": "ריהוט",
+      "price": 4600,
+      "unit": "יחידה",
+      "stock": 7,
+      "leadTimeDays": 10,
+      "dimensions": "130×75×34 ס\"מ",
+      "material": "אבן טרוורטין טבעית סתומה",
+      "colorHex": "#D8CEBE",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "description": "שולחן מרכזי מאבן טרוורטין טבעית בגימור מט המרכך החזרי אור ישירים."
+    },
+    {
+      "id": "prod-tile-limestone",
+      "sku": "TZ-FL-900",
+      "name": "אריחי ריצוף אבן גיר 120×120",
+      "storeId": "store-stone",
+      "storeName": "אבן ושיש צור",
+      "category": "ריצוף וחיפוי",
+      "price": 265,
+      "unit": "מ\"ר",
+      "stock": 420,
+      "leadTimeDays": 12,
+      "dimensions": "120×120×1 ס\"מ",
+      "material": "גרניט פורצלן בגוון אבן גיר",
+      "colorHex": "#DCD8CE",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "description": "אריחי פורצלן גדולים במרקם אבן גיר טבעית, תקן החלקה R10 למרפסות וסלון.",
+      "comparisonGroup": "cmp-limestone-120",
+      "comparisonLabel": "אריחי ריצוף אבן גיר 120×120"
+    },
+    {
+      "id": "prod-tile-terrazzo",
+      "sku": "TZ-FL-740",
+      "name": "אריחי טרצו אפור מעודן 100×100",
+      "storeId": "store-stone",
+      "storeName": "אבן ושיש צור",
+      "category": "ריצוף וחיפוי",
+      "price": 310,
+      "unit": "מ\"ר",
+      "stock": 280,
+      "leadTimeDays": 15,
+      "dimensions": "100×100×1.2 ס\"מ",
+      "material": "גרניט פורצלן דמוי טרצו אגרגט דק",
+      "colorHex": "#A7ABB0",
+      "suitableFor": [
+        "renovation",
+        "contractor"
+      ],
+      "description": "מתאים להדבקת ריצוף קיים בשיפוץ או כריצוף ראשי בדירת קבלן מודרנית."
+    },
+    {
+      "id": "prod-kitchen-smoked",
+      "sku": "GL-KT-550",
+      "name": "מערכת מטבח אלון מעושן ואי טרצו",
+      "storeId": "store-carpentry",
+      "storeName": "נגריית הגליל",
+      "category": "מטבח ונגרות",
+      "price": 44500,
+      "unit": "סט",
+      "stock": 4,
+      "leadTimeDays": 35,
+      "dimensions": "420×65 + אי 240×100 ס\"מ",
+      "material": "פורניר אלון מעושן + חזיתות גרפיט",
+      "colorHex": "#43464B",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "imageUrl": "/src/assets/images/set_urban_modern_1796038260143.jpg",
+      "description": "מטבח אדריכלי מלא כולל אי עבודה וטריקה שקטה, מותאם לנקודות אינסטלציה תקניות."
+    },
+    {
+      "id": "prod-cabinet-oak",
+      "sku": "GL-CB-220",
+      "name": "ספריית קיר ונגרות סלון אלון טבעי",
+      "storeId": "store-carpentry",
+      "storeName": "נגריית הגליל",
+      "category": "מטבח ונגרות",
+      "price": 16200,
+      "unit": "יחידה",
+      "stock": 5,
+      "leadTimeDays": 24,
+      "dimensions": "320×42×255 ס\"מ",
+      "material": "פורניר אלון מבוקע ותאורת מדף",
+      "colorHex": "#B8946B",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "imageUrl": "/src/assets/images/hero_architectural_mall_1796038260813.jpg",
+      "description": "יחידת נגרות רצפה-תקרה עם הכנה למיזוג נסתר ותאורת לד חמה 2700K."
+    },
+    {
+      "id": "prod-lamp-brass",
+      "sku": "OR-LP-104",
+      "name": "מנורת תלייה כיפה פליז מוברש",
+      "storeId": "store-lighting",
+      "storeName": "אור וצל תאורה",
+      "category": "תאורה",
+      "price": 1950,
+      "unit": "יחידה",
+      "stock": 22,
+      "leadTimeDays": 5,
+      "dimensions": "קוטר 42 ס\"מ",
+      "material": "פליז מוברש ואלומיניום",
+      "colorHex": "#C5A059",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "description": "מפיצה אלומת אור ממוקדת ונעימה מעל פינת אוכל, תומכת בעמעום DALI."
+    },
+    {
+      "id": "prod-lamp-linear",
+      "sku": "OR-LN-308",
+      "name": "גוף תאורה לינארי שחור מט 180 ס\"מ",
+      "storeId": "store-lighting",
+      "storeName": "אור וצל תאורה",
+      "category": "תאורה",
+      "price": 2650,
+      "unit": "יחידה",
+      "stock": 16,
+      "leadTimeDays": 7,
+      "dimensions": "180×3×4 ס\"מ",
+      "material": "אלומיניום אנודייז שחור · 3000K",
+      "colorHex": "#27272A",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "description": "אור חם מדויק מעל אי מטבח או שולחן עבודה ללא סנוור."
+    },
+    {
+      "id": "prod-door-flush",
+      "sku": "MS-DR-801",
+      "name": "דלת פנים בקו אפס אקוסטית אלון",
+      "storeId": "store-openings",
+      "storeName": "מסגרות אור וחלון",
+      "category": "דלתות וחלונות",
+      "price": 3450,
+      "unit": "יחידה",
+      "stock": 18,
+      "leadTimeDays": 21,
+      "dimensions": "90×215 ס\"מ",
+      "material": "פלקסבורד אקוסטי 38dB וצירים סמויים",
+      "colorHex": "#AD8B65",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "description": "משתלבת בקו הקיר הקיים ושומרת על פתחים תקניים ללא צורך בהרחבת משקוף."
+    },
+    {
+      "id": "prod-window-belgian",
+      "sku": "MS-WN-912",
+      "name": "פרופיל חלון אלומיניום דק בידוד כפול",
+      "storeId": "store-openings",
+      "storeName": "מסגרות אור וחלון",
+      "category": "דלתות וחלונות",
+      "price": 6800,
+      "unit": "יחידה",
+      "stock": 11,
+      "leadTimeDays": 28,
+      "dimensions": "220×240 ס\"מ",
+      "material": "אלומיניום תרמי אפור פחם + זכוכית Low-E",
+      "colorHex": "#2D3136",
+      "suitableFor": [
+        "renovation",
+        "contractor"
+      ],
+      "description": "שדרוג מפתח קיים לזכוכית מסננת קרינת UV ושומרת על חדירת אור מקסימלית."
+    },
+    {
+      "id": "prod-rug-wool",
+      "sku": "NV-RG-605",
+      "name": "שטיח צמר באריגה שטוחה 200×300",
+      "storeId": "store-furniture",
+      "storeName": "אולפן ריהוט נווה",
+      "category": "ריהוט",
+      "price": 3800,
+      "unit": "יחידה",
+      "stock": 0,
+      "leadTimeDays": 10,
+      "dimensions": "200×300 ס\"מ",
+      "material": "צמר ניו-זילנדי טבעי בגוון חול",
+      "colorHex": "#D9CFC1",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "description": "שטיח צמר ארוג בעבודת יד המרכך את האקוסטיקה בסלון ומשתלב עם אבן טבעית."
+    },
+    {
+      "id": "prod-bed-oak",
+      "sku": "WD-BD-101",
+      "name": "מיטה זוגית אלון מלא עם ראש מיטה מרופד",
+      "storeId": "store-furniture-wood",
+      "storeName": "מלאכת עץ ואלון",
+      "category": "ריהוט",
+      "price": 8900,
+      "unit": "יחידה",
+      "stock": 7,
+      "leadTimeDays": 21,
+      "dimensions": "180×210×105 ס\"מ",
+      "material": "עץ אלון אירופאי ובד פשתן אבן",
+      "colorHex": "#C2A37E",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "description": "מיטה זוגית רחבה עם ארגז מצעים סמוי, מותאמת לחדרי שינה ראשיים בדירות חדשות."
+    },
+    {
+      "id": "prod-console-walnut",
+      "sku": "WD-CN-204",
+      "name": "מזנון טלוויזיה אגוז אמריקאי 220 ס\"מ",
+      "storeId": "store-furniture-wood",
+      "storeName": "מלאכת עץ ואלון",
+      "category": "ריהוט",
+      "price": 6400,
+      "unit": "יחידה",
+      "stock": 4,
+      "leadTimeDays": 18,
+      "dimensions": "220×45×52 ס\"מ",
+      "material": "פורניר אגוז אמריקאי וחריצי אוורור סמויים",
+      "colorHex": "#6F4E37",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "description": "מזנון מרחף או עומד עם מעבר כבלים נסתר ושתי מגירות טריקה שקטה."
+    },
+    {
+      "id": "prod-nightstand-oak",
+      "sku": "WD-NS-090",
+      "name": "זוג שידות צד אלון ושיש טרוורטין",
+      "storeId": "store-furniture-wood",
+      "storeName": "מלאכת עץ ואלון",
+      "category": "ריהוט",
+      "price": 3200,
+      "unit": "סט",
+      "stock": 11,
+      "leadTimeDays": 12,
+      "dimensions": "48×40×50 ס\"מ",
+      "material": "עץ אלון מלא ומשטח אבן עליון",
+      "colorHex": "#D5C3A8",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "description": "זוג שידות קומפקטיות לחדר השינה עם משטח אבן עמיד ללחות."
+    },
+    {
+      "id": "prod-chairs-wishbone",
+      "sku": "SC-CH-310",
+      "name": "סט 4 כיסאות אוכל עץ מילה וחבל קלוע",
+      "storeId": "store-furniture-nordic",
+      "storeName": "סקנדי ליין רהיטים",
+      "category": "ריהוט",
+      "price": 4400,
+      "unit": "סט",
+      "stock": 12,
+      "leadTimeDays": 9,
+      "dimensions": "54×51×76 ס\"מ",
+      "material": "עץ מילה בהיר וחבל נייר דני טבעי",
+      "colorHex": "#D8C29D",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "description": "כיסאות פינת אוכל ארגונומיים וקלי משקל בעיצוב נורדי קלאסי."
+    },
+    {
+      "id": "prod-barstools-oak",
+      "sku": "SC-BS-142",
+      "name": "זוג כיסאות בר אלון מושחר ועור נאפה",
+      "storeId": "store-furniture-nordic",
+      "storeName": "סקנדי ליין רהיטים",
+      "category": "ריהוט",
+      "price": 2900,
+      "unit": "סט",
+      "stock": 9,
+      "leadTimeDays": 10,
+      "dimensions": "45×46×92 ס\"מ",
+      "material": "אלון מעושן וריפוד עור פחם",
+      "colorHex": "#3A3A3C",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "description": "גובה ישיבה 65 ס\"מ המותאם לאיי מטבח סטנדרטיים של קבלנים ושיפוצים."
+    },
+    {
+      "id": "prod-loveseat-sage",
+      "sku": "SC-LS-518",
+      "name": "ספת אירוח דו-מושבית בגוון מרווה",
+      "storeId": "store-furniture-nordic",
+      "storeName": "סקנדי ליין רהיטים",
+      "category": "ריהוט",
+      "price": 6900,
+      "unit": "יחידה",
+      "stock": 5,
+      "leadTimeDays": 14,
+      "dimensions": "175×90×76 ס\"מ",
+      "material": "בד קטיפה-פשתן רחיץ בגוון מרווה",
+      "colorHex": "#849B87",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "description": "ספה קומפקטית לפינת עבודה, חדר משפחה או דירות סטודיו."
+    },
+    {
+      "id": "prod-parquet-natural",
+      "sku": "PQ-OK-410",
+      "name": "פרקט אלון טבעי תלת-שכבתי 19 ס\"מ",
+      "storeId": "store-floor-parquet",
+      "storeName": "פרקט וחיפוי הצפון",
+      "category": "ריצוף וחיפוי",
+      "price": 295,
+      "unit": "מ\"ר",
+      "stock": 340,
+      "leadTimeDays": 8,
+      "dimensions": "220×19×1.4 ס\"מ",
+      "material": "אלון אירופאי מוברש בלכה מט-משי",
+      "colorHex": "#C8A97E",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "description": "מתאים להדבקה ישירה בשיפוץ או ליישום על תשתית קבלן, כולל תואם חימום תת-רצפתי.",
+      "comparisonGroup": "cmp-parquet-oak",
+      "comparisonLabel": "פרקט אלון טבעי תלת-שכבתי 19 ס״מ"
+    },
+    {
+      "id": "prod-parquet-herringbone",
+      "sku": "PQ-HB-720",
+      "name": "פרקט פישבון (אדרת דג) אלון מעושן",
+      "storeId": "store-floor-parquet",
+      "storeName": "פרקט וחיפוי הצפון",
+      "category": "ריצוף וחיפוי",
+      "price": 385,
+      "unit": "מ\"ר",
+      "stock": 0,
+      "leadTimeDays": 14,
+      "dimensions": "72×12×1.4 ס\"מ",
+      "material": "אלון מובחר בגוון חום-חם עמוק",
+      "colorHex": "#9E7B56",
+      "suitableFor": [
+        "renovation",
+        "contractor"
+      ],
+      "description": "פישבון קלאסי המעניק עומק אדריכלי לסלון ולמסדרונות (מלאי חדש מגיע בקרוב)."
+    },
+    {
+      "id": "prod-tile-microcement",
+      "sku": "AR-MC-830",
+      "name": "אריחי מיקרוצמנט חם 120×120",
+      "storeId": "store-floor-ceramic",
+      "storeName": "אריחי ארץ ושיש",
+      "category": "ריצוף וחיפוי",
+      "price": 245,
+      "unit": "מ\"ר",
+      "stock": 510,
+      "leadTimeDays": 7,
+      "dimensions": "120×120×0.9 ס\"מ",
+      "material": "גרניט פורצלן ספרדי במרקם בטון מוחלק",
+      "colorHex": "#C9C4BA",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "description": "מראה בטון מוחלק רציף כמעט ללא פוגות, עמיד במיוחד לשחיקה ולחדרי רחצה."
+    },
+    {
+      "id": "prod-slab-calacatta",
+      "sku": "AR-CL-950",
+      "name": "לוחות פורצלן דמוי שיש קלקטה 120×260",
+      "storeId": "store-floor-ceramic",
+      "storeName": "אריחי ארץ ושיש",
+      "category": "ריצוף וחיפוי",
+      "price": 420,
+      "unit": "מ\"ר",
+      "stock": 135,
+      "leadTimeDays": 16,
+      "dimensions": "120×260×0.6 ס\"מ",
+      "material": "פורצלן מדוקק בגימור משי מט",
+      "colorHex": "#EAE7E0",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "description": "לוחות ענק לחיפוי קירות חדרי רחצה, גב מטבח וסלון בחיבור נקי ללא תפרים."
+    },
+    {
+      "id": "prod-kitchen-sage-island",
+      "sku": "AG-KT-402",
+      "name": "מטבח פולימר בגוון מרווה ואי קוורץ לבן",
+      "storeId": "store-kitchen-aroma",
+      "storeName": "מטבחי אבן וגפן",
+      "category": "מטבח ונגרות",
+      "price": 39800,
+      "unit": "סט",
+      "stock": 5,
+      "leadTimeDays": 30,
+      "dimensions": "380×65 + אי 210×95 ס\"מ",
+      "material": "פולימר מט מרווה ומשטח קוורץ בהיר",
+      "colorHex": "#849B87",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "imageUrl": "/src/assets/images/set_scandinavian_light_1796038259670.jpg",
+      "description": "מערכת מטבח מאוזנת עם אי ישיבה ל-4 סועדים, מותאמת למפתחי אור וחלון מעל הכיור."
+    },
+    {
+      "id": "prod-kitchen-counter-quartz",
+      "sku": "AG-QT-118",
+      "name": "משטח שיש קוורץ אבן-טבעית + חיפוי גב תואם",
+      "storeId": "store-kitchen-aroma",
+      "storeName": "מטבחי אבן וגפן",
+      "category": "מטבח ונגרות",
+      "price": 1450,
+      "unit": "מ\"ר",
+      "stock": 85,
+      "leadTimeDays": 14,
+      "dimensions": "עובי 2 ס\"מ + חיפוי 60 ס\"מ",
+      "material": "אבן קוורץ דחוסה עם גידים עדינים",
+      "colorHex": "#EDEAE2",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "description": "משטח עבודה עמיד לחום ושריטות בחיתוך CNC מדויק כולל התקנה באתר.",
+      "comparisonGroup": "cmp-kitchen-quartz",
+      "comparisonLabel": "משטח שיש קוורץ + חיפוי גב תואם"
+    },
+    {
+      "id": "prod-kitchen-nano-black",
+      "sku": "FM-KT-880",
+      "name": "מטבח ננו-מט פחם בקו אפס נגד טביעות אצבע",
+      "storeId": "store-kitchen-forma",
+      "storeName": "פורמה מטבחים (Forma)",
+      "category": "מטבח ונגרות",
+      "price": 54000,
+      "unit": "סט",
+      "stock": 3,
+      "leadTimeDays": 42,
+      "dimensions": "460×65 + אי 260×105 ס\"מ",
+      "material": "ננו-לאמינט איטלקי שחור-גרפיט וידיות אינטגרליות",
+      "colorHex": "#2E3236",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "imageUrl": "/src/assets/images/set_urban_modern_1796038260143.jpg",
+      "description": "מטבח אדריכלי מינימליסטי עם חזיתות דוחות כתמים ומסילות שליפה כפולה."
+    },
+    {
+      "id": "prod-kitchen-tall-pantry",
+      "sku": "FM-PN-315",
+      "name": "יחידת מזווה ואינטגרלים רצפה-תקרה (240 ס\"מ)",
+      "storeId": "store-kitchen-forma",
+      "storeName": "פורמה מטבחים (Forma)",
+      "category": "מטבח ונגרות",
+      "price": 18900,
+      "unit": "יחידה",
+      "stock": 0,
+      "leadTimeDays": 28,
+      "dimensions": "240×62×260 ס\"מ",
+      "material": "ננו אפור חם ופרופיל אלומיניום מוברש",
+      "colorHex": "#595E63",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "description": "יחידת גבוהים למקרר אינטגרלי, תנור ומזווה נשלף בקו אפס עם הקיר (מלאי מתחדש בקרוב)."
+    },
+    {
+      "id": "prod-kitchen-country-oak",
+      "sku": "SK-KT-610",
+      "name": "מטבח כפרי-מודרני עץ אלון וצבע קשמיר",
+      "storeId": "store-kitchen-shaked",
+      "storeName": "מטבחי שקד ומסורת",
+      "category": "מטבח ונגרות",
+      "price": 46500,
+      "unit": "סט",
+      "stock": 4,
+      "leadTimeDays": 35,
+      "dimensions": "400×65 + דלפק 190×90 ס\"מ",
+      "material": "עץ אלון צרפתי וחזיתות מסגרת בצביעה אטומה קשמיר",
+      "colorHex": "#DDD5C7",
+      "suitableFor": [
+        "renovation",
+        "contractor"
+      ],
+      "imageUrl": "/src/assets/images/set_mediterranean_stone_1796038260009.jpg",
+      "description": "מטבח חם ומזמין עם מסגרות עץ דקות, ויטרינת זכוכית מחוסמת ופרזול בלום שקט."
+    },
+    {
+      "id": "prod-kitchen-island-butcher",
+      "sku": "SK-IS-205",
+      "name": "אי מטבח משפחתי בוצ׳ר אלון מלא (220×110)",
+      "storeId": "store-kitchen-shaked",
+      "storeName": "מטבחי שקד ומסורת",
+      "category": "מטבח ונגרות",
+      "price": 12600,
+      "unit": "יחידה",
+      "stock": 6,
+      "leadTimeDays": 21,
+      "dimensions": "220×110×90 ס\"מ",
+      "material": "עץ אלון מבוקע בעובי 4 ס\"מ ובסיס מגירות רחבות",
+      "colorHex": "#B69168",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "description": "אי עבודה וישיבה עם 6 מגירות אחסון עמוקות ושקע חשמל נשלף במשטח."
+    },
+    {
+      "id": "prod-kitchen-contractor-upgrade",
+      "sku": "MD-KT-101",
+      "name": "חבילת שדרוג מטבח קבלן (חזיתות מט + בלום)",
+      "storeId": "store-kitchen-modula",
+      "storeName": "מודולה מטבחי קבלן+",
+      "category": "מטבח ונגרות",
+      "price": 26800,
+      "unit": "סט",
+      "stock": 10,
+      "leadTimeDays": 20,
+      "dimensions": "360×65 + חצי אי 160 ס\"מ",
+      "material": "פורמייקה אולטרה-מט חול וגוף סנדוויץ׳ אדום",
+      "colorHex": "#E0D9CC",
+      "suitableFor": [
+        "contractor"
+      ],
+      "description": "תכנון מדויק על גבי תוכנית האינסטלציה של הקבלן ללא עלויות הזזת צנרת מיותרות."
+    },
+    {
+      "id": "prod-kitchen-modular-galley",
+      "sku": "MD-KT-240",
+      "name": "מטבח פסים קומפקטי לדירות עיר (340 ס\"מ)",
+      "storeId": "store-kitchen-modula",
+      "storeName": "מודולה מטבחי קבלן+",
+      "category": "מטבח ונגרות",
+      "price": 29500,
+      "unit": "סט",
+      "stock": 7,
+      "leadTimeDays": 18,
+      "dimensions": "340×65 ס\"מ + קלפות עליונות",
+      "material": "אלון טבעי משולב חזיתות לבן שבור מט",
+      "colorHex": "#F0EDE6",
+      "suitableFor": [
+        "renovation",
+        "contractor"
+      ],
+      "description": "פתרון חכם לדירות בשיפוץ או דירות 3 חדרים עם ניצול מלא של גובה התקרה.",
+      "comparisonGroup": "cmp-kitchen-galley",
+      "comparisonLabel": "מערכת מטבח פסים מודולרית 340 ס״מ"
+    },
+    {
+      "id": "prod-tile-limestone-aretz",
+      "sku": "AR-LS-120",
+      "name": "אריחי אבן גיר טבעית 120×120 — סדרת קבלנים",
+      "storeId": "store-floor-ceramic",
+      "storeName": "אריחי ארץ ושיש",
+      "category": "ריצוף וחיפוי",
+      "price": 239,
+      "unit": "מ\"ר",
+      "stock": 310,
+      "leadTimeDays": 10,
+      "dimensions": "120×120×1 ס\"מ",
+      "material": "גרניט פורצלן בגוון אבן גיר",
+      "colorHex": "#DCD8CE",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "description": "אותו דגם אריח אבן גיר 120×120 בתקן R10 באספקה ישירה ממלאי היבואן.",
+      "comparisonGroup": "cmp-limestone-120",
+      "comparisonLabel": "אריחי ריצוף אבן גיר 120×120"
+    },
+    {
+      "id": "prod-parquet-oak-tzur",
+      "sku": "TZ-PQ-190",
+      "name": "פרקט אלון אירופאי תלת-שכבתי 19 ס\"מ מט",
+      "storeId": "store-stone",
+      "storeName": "אבן ושיש צור",
+      "category": "ריצוף וחיפוי",
+      "price": 325,
+      "unit": "מ\"ר",
+      "stock": 180,
+      "leadTimeDays": 14,
+      "dimensions": "220×19×1.4 ס\"מ",
+      "material": "אלון אירופאי מוברש בלכה מט-משי",
+      "colorHex": "#C8A97E",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "description": "פרקט אלון תלת-שכבתי תואם חימום תת-רצפתי במלאי אבן ושיש צור.",
+      "comparisonGroup": "cmp-parquet-oak",
+      "comparisonLabel": "פרקט אלון טבעי תלת-שכבתי 19 ס״מ"
+    },
+    {
+      "id": "prod-sofa-linen-scandi",
+      "sku": "SC-SF-300",
+      "name": "ספת פשתן מודולרית 3 מושבים — קולקציית נורדיק",
+      "storeId": "store-furniture-nordic",
+      "storeName": "סקנדי ליין רהיטים",
+      "category": "ריהוט",
+      "price": 10450,
+      "unit": "יחידה",
+      "stock": 4,
+      "leadTimeDays": 16,
+      "dimensions": "260×102×78 ס\"מ",
+      "material": "פשתן בלגי ועץ אלון מלא",
+      "colorHex": "#E5DFD3",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "imageUrl": "/src/assets/images/set_mediterranean_stone_1796038260009.jpg",
+      "description": "גרסה זהה במידות ובבד הפשתן הרחיץ במסלול ייבוא חסכוני.",
+      "comparisonGroup": "cmp-sofa-linen",
+      "comparisonLabel": "ספת פשתן מודולרית 3 מושבים"
+    },
+    {
+      "id": "prod-table-oak-wood",
+      "sku": "WD-DN-200",
+      "name": "שולחן אוכל אלון אירופאי 200×95 (6 סועדים)",
+      "storeId": "store-furniture-wood",
+      "storeName": "מלאכת עץ ואלון",
+      "category": "ריהוט",
+      "price": 6750,
+      "unit": "יחידה",
+      "stock": 5,
+      "leadTimeDays": 20,
+      "dimensions": "200×95×75 ס\"מ",
+      "material": "אלון אירופאי מלא בלכה מט",
+      "colorHex": "#C9A87C",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "imageUrl": "/src/assets/images/set_scandinavian_light_1796038259670.jpg",
+      "description": "ייצור ישיר בסדנת מלאכת עץ ואלון באותן מידות וגימור שמן-מט.",
+      "comparisonGroup": "cmp-dining-oak",
+      "comparisonLabel": "שולחן אוכל אלון מלא 6 סועדים"
+    },
+    {
+      "id": "prod-quartz-counter-tzur",
+      "sku": "TZ-QT-210",
+      "name": "משטח שיש קוורץ אבן-טבעית + חיפוי 60 ס\"מ",
+      "storeId": "store-stone",
+      "storeName": "אבן ושיש צור",
+      "category": "מטבח ונגרות",
+      "price": 1320,
+      "unit": "מ\"ר",
+      "stock": 60,
+      "leadTimeDays": 12,
+      "dimensions": "עובי 2 ס\"מ + חיפוי 60 ס\"מ",
+      "material": "אבן קוורץ דחוסה עם גידים עדינים",
+      "colorHex": "#EDEAE2",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "description": "אספקת לוח שיש קוורץ תואם כולל עיבוד קנט וחיתוך כיור בהתקנה ישירה.",
+      "comparisonGroup": "cmp-kitchen-quartz",
+      "comparisonLabel": "משטח שיש קוורץ + חיפוי גב תואם"
+    },
+    {
+      "id": "prod-quartz-counter-modula",
+      "sku": "MD-QT-118",
+      "name": "חבילת שיש קוורץ אבן-טבעית קבלן+",
+      "storeId": "store-kitchen-modula",
+      "storeName": "מודולה מטבחי קבלן+",
+      "category": "מטבח ונגרות",
+      "price": 1390,
+      "unit": "מ\"ר",
+      "stock": 95,
+      "leadTimeDays": 10,
+      "dimensions": "עובי 2 ס\"מ + חיפוי 60 ס\"מ",
+      "material": "אבן קוורץ דחוסה עם גידים עדינים",
+      "colorHex": "#EDEAE2",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "description": "משטח שיש קוורץ בתיאום ישיר עם מידות מטבח הקבלן ואספקה מהירה.",
+      "comparisonGroup": "cmp-kitchen-quartz",
+      "comparisonLabel": "משטח שיש קוורץ + חיפוי גב תואם"
+    },
+    {
+      "id": "prod-kitchen-galley-galil",
+      "sku": "GL-KT-340",
+      "name": "מערכת מטבח אלון ולבן מט 340 ס\"מ",
+      "storeId": "store-carpentry",
+      "storeName": "נגריית הגליל",
+      "category": "מטבח ונגרות",
+      "price": 33200,
+      "unit": "סט",
+      "stock": 3,
+      "leadTimeDays": 30,
+      "dimensions": "340×65 ס\"מ + קלפות עליונות",
+      "material": "אלון טבעי משולב חזיתות לבן שבור מט",
+      "colorHex": "#F0EDE6",
+      "suitableFor": [
+        "renovation",
+        "contractor"
+      ],
+      "description": "מטבח פסים מקביל בייצור נגרות בוטיק כולל קלפות עליונות וטריקה שקטה.",
+      "comparisonGroup": "cmp-kitchen-galley",
+      "comparisonLabel": "מערכת מטבח פסים מודולרית 340 ס״מ"
+    },
+    {
+      "id": "prod-ikea-sofa-kivik",
+      "sku": "IK-KV-301",
+      "name": "ספת KIVIK תלת-מושבית פשתן חול (IKEA)",
+      "storeId": "store-ikea",
+      "storeName": "איקאה (IKEA)",
+      "category": "ריהוט",
+      "price": 3990,
+      "unit": "יחידה",
+      "stock": 24,
+      "leadTimeDays": 4,
+      "dimensions": "228×95×83 ס\"מ",
+      "material": "בד פשתן וכותנה רחיץ בגוון חול טבעי",
+      "colorHex": "#E5DFD3",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "imageUrl": "/src/assets/images/set_scandinavian_light_1796038259670.jpg",
+      "externalUrl": "https://www.ikea.com/il/he/search/?q=KIVIK",
+      "description": "ספה רחבה עם כריות קצף זיכרון וכיסויים נשלפים לכביסה, באספקה מיידית ממחסני איקאה.",
+      "comparisonGroup": "cmp-sofa-linen",
+      "comparisonLabel": "ספת פשתן מודולרית 3 מושבים"
+    },
+    {
+      "id": "prod-ikea-soderhamn",
+      "sku": "IK-SD-304",
+      "name": "ספת SÖDERHAMN מודולרית 3 מושבים עם שזלונג (IKEA)",
+      "storeId": "store-ikea",
+      "storeName": "איקאה (IKEA)",
+      "category": "ריהוט",
+      "price": 4495,
+      "unit": "יחידה",
+      "stock": 16,
+      "leadTimeDays": 5,
+      "dimensions": "285×99×83 ס\"מ",
+      "material": "בד אריג VIARP בז׳-חום רחיץ עם רגלי מתכת",
+      "colorHex": "#DDD5C7",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "imageUrl": "/src/assets/images/hero_interior_living_1796111896146.jpg",
+      "externalUrl": "https://www.ikea.com/il/he/search/?q=SODERHAMN",
+      "description": "ספה נמוכה ואוורירית מסדרת SÖDERHAMN האייקונית של איקאה — מודולרית ומותאמת לגרירה ותכנון מדויק."
+    },
+    {
+      "id": "prod-ikea-poang",
+      "sku": "IK-PG-102",
+      "name": "כורסת POÄNG עץ ליבנה וכרית בד קניסה בז׳ (IKEA)",
+      "storeId": "store-ikea",
+      "storeName": "איקאה (IKEA)",
+      "category": "ריהוט",
+      "price": 695,
+      "unit": "יחידה",
+      "stock": 42,
+      "leadTimeDays": 3,
+      "dimensions": "68×82×100 ס\"מ",
+      "material": "פורניר עץ ליבנה כפוף וכרית ארגונומית",
+      "colorHex": "#D8C3A5",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "externalUrl": "https://www.ikea.com/il/he/search/?q=POANG",
+      "description": "כורסת הקריאה המפורסמת של איקאה בעלת גמישות קפיצית נוחה במיוחד לסלון ולפינת אירוח."
+    },
+    {
+      "id": "prod-ikea-besta-tv",
+      "sku": "IK-BS-180",
+      "name": "מזנון טלוויזיה BESTÅ אלון לבן 180×42 (IKEA)",
+      "storeId": "store-ikea",
+      "storeName": "איקאה (IKEA)",
+      "category": "ריהוט",
+      "price": 1695,
+      "unit": "יחידה",
+      "stock": 28,
+      "leadTimeDays": 4,
+      "dimensions": "180×42×48 ס\"מ",
+      "material": "למינציה בגימור אלון לבן וטריקה שקטה",
+      "colorHex": "#ECE6DC",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "externalUrl": "https://www.ikea.com/il/he/search/?q=BESTA",
+      "description": "מזנון קיר / רצפה מודולרי מסדרת BESTÅ עם פתחי כבלים נסתרים ומגירות אחסון."
+    },
+    {
+      "id": "prod-ikea-billy-bookcase",
+      "sku": "IK-BL-160",
+      "name": "ספריית BILLY כפולה פורניר אלון 160×28 (IKEA)",
+      "storeId": "store-ikea",
+      "storeName": "איקאה (IKEA)",
+      "category": "ריהוט",
+      "price": 990,
+      "unit": "יחידה",
+      "stock": 50,
+      "leadTimeDays": 3,
+      "dimensions": "160×28×202 ס\"מ",
+      "material": "פורניר אלון טבעי ומדפים מתכווננים",
+      "colorHex": "#C7A983",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "externalUrl": "https://www.ikea.com/il/he/search/?q=BILLY",
+      "description": "הספרייה הנמכרת ביותר של איקאה — צרה ומדויקת לקירות סלון או חדר עבודה."
+    },
+    {
+      "id": "prod-ikea-stockholm-coffee",
+      "sku": "IK-ST-180",
+      "name": "שולחן סלון STOCKHOLM פורניר אגוז 180×59 (IKEA)",
+      "storeId": "store-ikea",
+      "storeName": "איקאה (IKEA)",
+      "category": "ריהוט",
+      "price": 1495,
+      "unit": "יחידה",
+      "stock": 19,
+      "leadTimeDays": 4,
+      "dimensions": "180×59×40 ס\"מ",
+      "material": "פורניר אגוז טבעי בעיצוב אובלי ומדף תחתון",
+      "colorHex": "#7A543E",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "externalUrl": "https://www.ikea.com/il/he/search/?q=STOCKHOLM",
+      "description": "שולחן קפה אובלי אלגנטי מסדרת הפרימיום STOCKHOLM של איקאה."
+    },
+    {
+      "id": "prod-ikea-malm-bed",
+      "sku": "IK-ML-160",
+      "name": "מיטה זוגית MALM אלון לבן + 4 מגירות (IKEA)",
+      "storeId": "store-ikea",
+      "storeName": "איקאה (IKEA)",
+      "category": "ריהוט",
+      "price": 2195,
+      "unit": "יחידה",
+      "stock": 22,
+      "leadTimeDays": 5,
+      "dimensions": "176×209×100 ס\"מ",
+      "material": "פורניר אלון מולבן + ארגזי אחסון על גלגלים",
+      "colorHex": "#E5DCCB",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "externalUrl": "https://www.ikea.com/il/he/search/?q=MALM",
+      "description": "מיטה זוגית קלאסית מסדרת MALM למזרן 160×200 עם 4 מגירות אחסון נסתרות."
+    },
+    {
+      "id": "prod-ikea-dining-morbylanga",
+      "sku": "IK-MB-200",
+      "name": "שולחן אוכל MÖRBYLÅNGA פורניר אלון 200×95 (IKEA)",
+      "storeId": "store-ikea",
+      "storeName": "איקאה (IKEA)",
+      "category": "ריהוט",
+      "price": 4290,
+      "unit": "יחידה",
+      "stock": 15,
+      "leadTimeDays": 5,
+      "dimensions": "200×95×75 ס\"מ",
+      "material": "פורניר אלון מלא עבה עם קצוות משויפים",
+      "colorHex": "#C9A87C",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "imageUrl": "/src/assets/images/set_scandinavian_light_1796038259670.jpg",
+      "externalUrl": "https://www.ikea.com/il/he/search/?q=MORBYLANGA",
+      "description": "שולחן פינת אוכל רחב ל-6–8 סועדים בעיצוב סקנדינבי עמיד במיוחד.",
+      "comparisonGroup": "cmp-dining-oak",
+      "comparisonLabel": "שולחן אוכל אלון מלא 6 סועדים"
+    },
+    {
+      "id": "prod-ikea-kitchen-metod",
+      "sku": "IK-MT-340",
+      "name": "מערכת מטבח METOD לבן מט ואלון (340 ס\"מ)",
+      "storeId": "store-ikea",
+      "storeName": "איקאה (IKEA)",
+      "category": "מטבח ונגרות",
+      "price": 19800,
+      "unit": "סט",
+      "stock": 11,
+      "leadTimeDays": 12,
+      "dimensions": "340×62×228 ס\"מ",
+      "material": "חזיתות VOXTORP לבן מט ומשטח אלון KARLBY",
+      "colorHex": "#F0EDE6",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "imageUrl": "/src/assets/images/mall_kitchen_showcase_1796111896886.jpg",
+      "externalUrl": "https://www.ikea.com/il/he/search/?q=METOD",
+      "description": "מטבח מודולרי גמיש כולל מגירות טריקה שקטה MAXIMERA, ארונות עליונים ומשטח עבודה מוכן להתקנה.",
+      "comparisonGroup": "cmp-kitchen-galley",
+      "comparisonLabel": "מערכת מטבח פסים מודולרית 340 ס״מ"
+    },
+    {
+      "id": "prod-ikea-pax-wardrobe",
+      "sku": "IK-PX-250",
+      "name": "ארון קיר מודולרי PAX אלון לבן ודלתות הזזה (250 ס\"מ)",
+      "storeId": "store-ikea",
+      "storeName": "איקאה (IKEA)",
+      "category": "מטבח ונגרות",
+      "price": 6450,
+      "unit": "סט",
+      "stock": 18,
+      "leadTimeDays": 7,
+      "dimensions": "250×60×236 ס\"מ",
+      "material": "גוף למינציה אלון לבן ומסילות הזזה שקטות",
+      "colorHex": "#EAE5DC",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "externalUrl": "https://www.ikea.com/il/he/search/?q=PAX",
+      "description": "מערכת אחסון מודולרית מותאמת לנישות קבלן עם סלסלות נשלפות, מדפי נעליים ותאורת LED פנימית."
+    },
+    {
+      "id": "prod-ikea-lamp-sinnerlig",
+      "sku": "IK-SN-050",
+      "name": "גוף תאורה תלוי SINNERLIG במבוק ארוג 50 ס\"מ",
+      "storeId": "store-ikea",
+      "storeName": "איקאה (IKEA)",
+      "category": "תאורה",
+      "price": 495,
+      "unit": "יחידה",
+      "stock": 34,
+      "leadTimeDays": 3,
+      "dimensions": "קוטר 50 ס\"מ",
+      "material": "במבוק טבעי ארוג בעבודת יד",
+      "colorHex": "#CBB187",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "externalUrl": "https://www.ikea.com/il/he/search/?q=SINNERLIG",
+      "description": "מפיץ אור חם ורך מעל פינת אוכל או סלון, יוצר דפוס צל עדין בחדר."
+    },
+    {
+      "id": "prod-betili-sofa-milano",
+      "sku": "BT-SF-310",
+      "name": "ספת 3 מושבים MILANO פשתן טבעי (ביתילי)",
+      "storeId": "store-betili",
+      "storeName": "ביתילי (Betili)",
+      "category": "ריהוט",
+      "price": 9490,
+      "unit": "יחידה",
+      "stock": 8,
+      "leadTimeDays": 14,
+      "dimensions": "245×98×80 ס\"מ",
+      "material": "בד פשתן רחיץ דוחה כתמים ורגלי אלון מלא",
+      "colorHex": "#E5DFD3",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "imageUrl": "/src/assets/images/set_mediterranean_stone_1796038260009.jpg",
+      "description": "ספת אירוח קלאסית עם תפירת קדר עדינה ומושבים עמוקים מקולקציית ביתילי.",
+      "comparisonGroup": "cmp-sofa-linen",
+      "comparisonLabel": "ספת פשתן מודולרית 3 מושבים"
+    },
+    {
+      "id": "prod-betili-dining-venice",
+      "sku": "BT-DN-200",
+      "name": "שולחן אוכל אלון טבעי 200×95 — סדרת ונציה",
+      "storeId": "store-betili",
+      "storeName": "ביתילי (Betili)",
+      "category": "ריהוט",
+      "price": 6990,
+      "unit": "יחידה",
+      "stock": 7,
+      "leadTimeDays": 14,
+      "dimensions": "200×95×76 ס\"מ",
+      "material": "עץ אלון אירופאי מלא בגימור שמן מט",
+      "colorHex": "#C9A87C",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "imageUrl": "/src/assets/images/set_scandinavian_light_1796038259670.jpg",
+      "description": "שולחן אוכל מרשים ל-6 עד 8 סועדים עם אפשרות הגדלה מבית ביתילי.",
+      "comparisonGroup": "cmp-dining-oak",
+      "comparisonLabel": "שולחן אוכל אלון מלא 6 סועדים"
+    },
+    {
+      "id": "prod-betili-armchair-cloud",
+      "sku": "BT-CH-105",
+      "name": "כורסת אירוח מסתובבת בוקלה שמנת (ביתילי)",
+      "storeId": "store-betili",
+      "storeName": "ביתילי (Betili)",
+      "category": "ריהוט",
+      "price": 3290,
+      "unit": "יחידה",
+      "stock": 13,
+      "leadTimeDays": 10,
+      "dimensions": "84×82×75 ס\"מ",
+      "material": "בד בוקלה עשיר ובסיס מסתובב 360°",
+      "colorHex": "#F0ECE2",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "description": "כורסה מעוגלת ועוטפת לפינת הסלון, אידיאלית מול ויטרינת האור."
+    },
+    {
+      "id": "prod-negev-tile-limestone",
+      "sku": "NG-LS-120",
+      "name": "אריח פורצלן Limestone מט 120×120 (נגב)",
+      "storeId": "store-negev",
+      "storeName": "נגב קרמיקה (Negev)",
+      "category": "ריצוף וחיפוי",
+      "price": 249,
+      "unit": "מ\"ר",
+      "stock": 640,
+      "leadTimeDays": 7,
+      "dimensions": "120×120×1 ס\"מ",
+      "material": "גרניט פורצלן איטלקי דמוי אבן גיר R10",
+      "colorHex": "#DCD8CE",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "description": "סדרת הדגל של נגב קרמיקה לפרויקטי קבלן ושיפוצים בחיתוך לייזר מדויק.",
+      "comparisonGroup": "cmp-limestone-120",
+      "comparisonLabel": "אריחי ריצוף אבן גיר 120×120"
+    },
+    {
+      "id": "prod-negev-parquet-oak",
+      "sku": "NG-PQ-190",
+      "name": "פרקט עץ אלון טבעי תלת-שכבתי 19 ס\"מ (נגב)",
+      "storeId": "store-negev",
+      "storeName": "נגב קרמיקה (Negev)",
+      "category": "ריצוף וחיפוי",
+      "price": 289,
+      "unit": "מ\"ר",
+      "stock": 410,
+      "leadTimeDays": 9,
+      "dimensions": "220×19×1.4 ס\"מ",
+      "material": "אלון אירופאי מוברש · תואם חימום תת-רצפתי",
+      "colorHex": "#C8A97E",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "description": "פרקט עץ איכותי עם חיבור קליק מהיר ושכבת שחיקה עליונה עבה של 3.5 מ\"מ.",
+      "comparisonGroup": "cmp-parquet-oak",
+      "comparisonLabel": "פרקט אלון טבעי תלת-שכבתי 19 ס״מ"
+    },
+    {
+      "id": "prod-regba-kitchen-galley",
+      "sku": "RG-KT-340",
+      "name": "מטבח קבלן מודולרי 340 ס\"מ — קולקציית רגבה",
+      "storeId": "store-regba",
+      "storeName": "מטבחי רגבה (Regba)",
+      "category": "מטבח ונגרות",
+      "price": 31900,
+      "unit": "סט",
+      "stock": 6,
+      "leadTimeDays": 28,
+      "dimensions": "340×65 ס\"מ + קלפות עליונות",
+      "material": "חזיתות פורניר אלון ולבן מט + פרזול בלום",
+      "colorHex": "#F0EDE6",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "imageUrl": "/src/assets/images/set_urban_modern_1796038260143.jpg",
+      "description": "מערכת מטבח תקנית מבית מטבחי רגבה הכוללת ליווי מדידה בשטח ו-7 שנות אחריות.",
+      "comparisonGroup": "cmp-kitchen-galley",
+      "comparisonLabel": "מערכת מטבח פסים מודולרית 340 ס״מ"
+    },
+    {
+      "id": "prod-regba-quartz-counter",
+      "sku": "RG-QT-100",
+      "name": "משטח קוורץ אבן-טבעית + חיפוי גב 60 ס\"מ (רגבה)",
+      "storeId": "store-regba",
+      "storeName": "מטבחי רגבה (Regba)",
+      "category": "מטבח ונגרות",
+      "price": 1380,
+      "unit": "מ\"ר",
+      "stock": 110,
+      "leadTimeDays": 14,
+      "dimensions": "עובי 2 ס\"מ + חיפוי 60 ס\"מ",
+      "material": "אבן קוורץ דחוסה עמידה לחום ושריטות",
+      "colorHex": "#EDEAE2",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "description": "משטח עבודה משולב בהזמנת מטבח רגבה כולל פתח כיור בהתקנה שטוחה.",
+      "comparisonGroup": "cmp-kitchen-quartz",
+      "comparisonLabel": "משטח שיש קוורץ + חיפוי גב תואם"
+    },
+    {
+      "id": "prod-mt-pendant-trio",
+      "sku": "MT-LT-303",
+      "name": "שלישיית גופי תאורה פליז וכדורי אופל (מחסני תאורה)",
+      "storeId": "store-machsanei-teura",
+      "storeName": "מחסני תאורה",
+      "category": "תאורה",
+      "price": 1490,
+      "unit": "יחידה",
+      "stock": 28,
+      "leadTimeDays": 3,
+      "dimensions": "90×25×120 ס\"מ",
+      "material": "פליז מוברש וזכוכית חלבית · 3000K",
+      "colorHex": "#D1AD64",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "description": "שנדלייר מודרני מאוזן לפינת אוכל או מעל אי מטבח, כולל נורות לד חסכוניות."
+    },
+    {
+      "id": "prod-mt-track-black",
+      "sku": "MT-TR-200",
+      "name": "פס צבירה מגנטי שקוע 200 ס\"מ + 4 ספוטים (מחסני תאורה)",
+      "storeId": "store-machsanei-teura",
+      "storeName": "מחסני תאורה",
+      "category": "תאורה",
+      "price": 1790,
+      "unit": "סט",
+      "stock": 22,
+      "leadTimeDays": 4,
+      "dimensions": "200×6×5 ס\"מ",
+      "material": "אלומיניום שחור מט · CRI 92",
+      "colorHex": "#25282C",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "description": "מערכת פס צבירה מגנטית המאפשרת הזזת ספוטים חופשית לאורך התקרה ללא שינוי נקודת החשמל."
+    },
+    {
+      "id": "prod-ace-door-laminate",
+      "sku": "AC-DR-805",
+      "name": "דלת פנים כנף למינטו לבן משי ומשקוף פולימר (אייס)",
+      "storeId": "store-ace",
+      "storeName": "אייס (ACE)",
+      "category": "דלתות וחלונות",
+      "price": 1690,
+      "unit": "יחידה",
+      "stock": 40,
+      "leadTimeDays": 6,
+      "dimensions": "80×205 ס\"מ",
+      "material": "משקוף פולימר עמיד למים וכנף פלקסבורד",
+      "colorHex": "#F3F1EC",
+      "suitableFor": [
+        "renovation",
+        "contractor"
+      ],
+      "description": "דלת פנים עמידה בפני לחות ומים באספקה מהירה מסניפי אייס."
+    },
+    {
+      "id": "prod-ace-utility-cabinet",
+      "sku": "AC-CB-160",
+      "name": "ארון שירות ואחסון גבוה 160 ס\"מ אלון וגרפיט (אייס)",
+      "storeId": "store-ace",
+      "storeName": "אייס (ACE)",
+      "category": "מטבח ונגרות",
+      "price": 2150,
+      "unit": "יחידה",
+      "stock": 19,
+      "leadTimeDays": 5,
+      "dimensions": "160×45×200 ס\"מ",
+      "material": "מלמין איכותי עמיד בשריטות + פרזול מתכת",
+      "colorHex": "#B89B74",
+      "suitableFor": [
+        "renovation",
+        "contractor"
+      ],
+      "description": "פתרון אחסון רחב למרפסת שירות, חדר עבודה או מזווה דירתי."
+    },
+    {
+      "id": "prod-zara-coffee-mango",
+      "sku": "ZH-CT-110",
+      "name": "שולחן סלון עץ מנגו מפוסל (Zara Home)",
+      "storeId": "store-zara-home",
+      "storeName": "זארה הום (Zara Home)",
+      "category": "ריהוט",
+      "price": 2890,
+      "unit": "יחידה",
+      "stock": 12,
+      "leadTimeDays": 5,
+      "dimensions": "110×70×36 ס\"מ",
+      "material": "עץ מנגו מלא בגימור טבעי מוברש",
+      "colorHex": "#B78E65",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "description": "שולחן מרכזי אורגני בעל נוכחות חמה שמשתלבת נהדר מעל שטיחים בהירים."
+    },
+    {
+      "id": "prod-zara-rug-jute",
+      "sku": "ZH-RG-230",
+      "name": "שטיח יוטה וצמר ארוג 200×300 (Zara Home)",
+      "storeId": "store-zara-home",
+      "storeName": "זארה הום (Zara Home)",
+      "category": "ריהוט",
+      "price": 1990,
+      "unit": "יחידה",
+      "stock": 16,
+      "leadTimeDays": 4,
+      "dimensions": "200×300 ס\"מ",
+      "material": "70% סיבי יוטה טבעיים · 30% צמר רך",
+      "colorHex": "#D5C7B2",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "description": "שטיח טבעי רב-תכליתי לסלון ופינת האוכל במרקם אריגה עשיר."
+    },
+    {
+      "id": "prod-aminach-bed-loft",
+      "sku": "AM-BD-180",
+      "name": "מיטה זוגית מרופדת LOFT עם ארגז מצעים (עמינח)",
+      "storeId": "store-aminach",
+      "storeName": "עמינח סנטר (Aminach)",
+      "category": "ריהוט",
+      "price": 7850,
+      "unit": "יחידה",
+      "stock": 9,
+      "leadTimeDays": 14,
+      "dimensions": "180×210×112 ס\"מ",
+      "material": "בד אריג אבן רחיץ + בוכנות פנאומטיות",
+      "colorHex": "#DCD6CA",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "description": "מיטה זוגית רחבה מקולקציית עמינח הכוללת ארגז מצעים עמוק ומאוורר וראש מיטה רך."
+    }
+  ],
+  "designSets": [
+    {
+      "id": "set-contractor-core",
+      "name": "סט קבלן חכם ומאוזן",
+      "subtitle": "מותאם למסגרת תקציב בסיסית לדירה חדשה מקבלן",
+      "styleLabel": "מודרני מאוזן",
+      "totalPrice": 34900,
+      "imageUrl": "/src/assets/images/hero_architectural_mall_1796038260813.jpg",
+      "suitableFor": [
+        "contractor"
+      ],
+      "roomFocus": "סלון ומטבח",
+      "wallColorHex": "#F4F3EF",
+      "floorMaterial": "אבן גיר 120×120 בגוון שמנת",
+      "items": [
+        {
+          "productId": "prod-sofa-linen",
+          "productName": "ספת פשתן מודולרית 3 מושבים",
+          "storeName": "אולפן ריהוט נווה",
+          "quantity": 1,
+          "unitPrice": 11800
+        },
+        {
+          "productId": "prod-tile-limestone",
+          "productName": "אריחי ריצוף אבן גיר 120×120 (60 מ\"ר)",
+          "storeName": "אבן ושיש צור",
+          "quantity": 60,
+          "unitPrice": 265
+        },
+        {
+          "productId": "prod-lamp-brass",
+          "productName": "מנורת תלייה כיפה פליז מוברש",
+          "storeName": "אור וצל תאורה",
+          "quantity": 2,
+          "unitPrice": 1950
+        },
+        {
+          "productId": "prod-coffee-travertine",
+          "productName": "שולחן סלון טרוורטין מלוטש מט",
+          "storeName": "אבן ושיש צור",
+          "quantity": 1,
+          "unitPrice": 3300
+        }
+      ]
+    },
+    {
+      "id": "set-scandi",
+      "name": "סט סקנדינבי בהיר",
+      "subtitle": "עץ אלון בהיר, אבן גיר רכה ותאורת פליז חמה",
+      "styleLabel": "סקנדינבי טבעי",
+      "totalPrice": 46800,
+      "imageUrl": "/src/assets/images/set_scandinavian_light_1796038259670.jpg",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "roomFocus": "סלון ופינת אוכל",
+      "wallColorHex": "#F3F1EC",
+      "floorMaterial": "אבן גיר טבעית בהירה",
+      "items": [
+        {
+          "productId": "prod-table-oak",
+          "productName": "שולחן אוכל אלון בהיר 6 סועדים",
+          "storeName": "אולפן ריהוט נווה",
+          "quantity": 1,
+          "unitPrice": 7400
+        },
+        {
+          "productId": "prod-chair-boucle",
+          "productName": "כורסת בוקלה פיסולית",
+          "storeName": "אולפן ריהוט נווה",
+          "quantity": 2,
+          "unitPrice": 3900
+        },
+        {
+          "productId": "prod-cabinet-oak",
+          "productName": "ספריית קיר ונגרות סלון אלון טבעי",
+          "storeName": "נגריית הגליל",
+          "quantity": 1,
+          "unitPrice": 16200
+        },
+        {
+          "productId": "prod-tile-limestone",
+          "productName": "אריחי ריצוף אבן גיר 120×120 (50 מ\"ר)",
+          "storeName": "אבן ושיש צור",
+          "quantity": 50,
+          "unitPrice": 265
+        },
+        {
+          "productId": "prod-lamp-brass",
+          "productName": "מנורת תלייה כיפה פליז מוברש",
+          "storeName": "אור וצל תאורה",
+          "quantity": 1,
+          "unitPrice": 2150
+        }
+      ]
+    },
+    {
+      "id": "set-mediterranean",
+      "name": "סט אבן ים-תיכוני",
+      "subtitle": "טרוורטין טבעי, בדי פשתן והדגשת כניסת אור טבעי",
+      "styleLabel": "ים-תיכוני אדריכלי",
+      "totalPrice": 64500,
+      "imageUrl": "/src/assets/images/set_mediterranean_stone_1796038260009.jpg",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "roomFocus": "חלל מרכזי מלא",
+      "wallColorHex": "#EAE2D3",
+      "floorMaterial": "אבן גיר חמה מלוטשת מט",
+      "items": [
+        {
+          "productId": "prod-sofa-linen",
+          "productName": "ספת פשתן מודולרית 3 מושבים",
+          "storeName": "אולפן ריהוט נווה",
+          "quantity": 2,
+          "unitPrice": 11800
+        },
+        {
+          "productId": "prod-coffee-travertine",
+          "productName": "שולחן סלון טרוורטין מלוטש מט",
+          "storeName": "אבן ושיש צור",
+          "quantity": 1,
+          "unitPrice": 4600
+        },
+        {
+          "productId": "prod-cabinet-oak",
+          "productName": "ספריית קיר ונגרות סלון אלון טבעי",
+          "storeName": "נגריית הגליל",
+          "quantity": 1,
+          "unitPrice": 16200
+        },
+        {
+          "productId": "prod-tile-limestone",
+          "productName": "אריחי ריצוף אבן גיר 120×120 (60 מ\"ר)",
+          "storeName": "אבן ושיש צור",
+          "quantity": 60,
+          "unitPrice": 265
+        },
+        {
+          "productId": "prod-door-flush",
+          "productName": "דלת פנים בקו אפס אקוסטית אלון",
+          "storeName": "מסגרות אור וחלון",
+          "quantity": 1,
+          "unitPrice": 4200
+        }
+      ]
+    },
+    {
+      "id": "set-urban",
+      "name": "סט אורבני מודרני ונגרות מטבח",
+      "subtitle": "מטבח אלון מעושן, טרצו ותאורה לינארית לשדרוג מקיף",
+      "styleLabel": "אורבני מדויק",
+      "totalPrice": 92400,
+      "imageUrl": "/src/assets/images/set_urban_modern_1796038260143.jpg",
+      "suitableFor": [
+        "renovation",
+        "contractor"
+      ],
+      "roomFocus": "מטבח + סלון פתוח",
+      "wallColorHex": "#E8EAED",
+      "floorMaterial": "טרצו אפור מעודן 100×100",
+      "items": [
+        {
+          "productId": "prod-kitchen-smoked",
+          "productName": "מערכת מטבח אלון מעושן ואי טרצו",
+          "storeName": "נגריית הגליל",
+          "quantity": 1,
+          "unitPrice": 44500
+        },
+        {
+          "productId": "prod-tile-terrazzo",
+          "productName": "אריחי טרצו אפור מעודן 100×100 (75 מ\"ר)",
+          "storeName": "אבן ושיש צור",
+          "quantity": 75,
+          "unitPrice": 310
+        },
+        {
+          "productId": "prod-lamp-linear",
+          "productName": "גוף תאורה לינארי שחור מט 180 ס\"מ",
+          "storeName": "אור וצל תאורה",
+          "quantity": 2,
+          "unitPrice": 2650
+        },
+        {
+          "productId": "prod-window-belgian",
+          "productName": "פרופיל חלון אלומיניום דק בידוד כפול",
+          "storeName": "מסגרות אור וחלון",
+          "quantity": 2,
+          "unitPrice": 6800
+        },
+        {
+          "productId": "prod-chair-boucle",
+          "productName": "כורסת בוקלה פיסולית",
+          "storeName": "אולפן ריהוט נווה",
+          "quantity": 1,
+          "unitPrice": 5750
+        }
+      ]
+    },
+    {
+      "id": "set-kitchen-forma",
+      "name": "סט מטבח קו-אפס ופינת אירוח",
+      "subtitle": "מטבח ננו-מט פחם, כיסאות בר וריצוף מיקרוצמנט לתיאום קבלן מלא",
+      "styleLabel": "מטבח אדריכלי",
+      "totalPrice": 66900,
+      "imageUrl": "/src/assets/images/set_urban_modern_1796038260143.jpg",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "roomFocus": "מטבח פתוח ופינת בר",
+      "wallColorHex": "#EBEAE6",
+      "floorMaterial": "מיקרוצמנט חם 120×120",
+      "items": [
+        {
+          "productId": "prod-kitchen-nano-black",
+          "productName": "מטבח ננו-מט פחם בקו אפס נגד טביעות אצבע",
+          "storeName": "פורמה מטבחים (Forma)",
+          "quantity": 1,
+          "unitPrice": 54000
+        },
+        {
+          "productId": "prod-barstools-oak",
+          "productName": "זוג כיסאות בר אלון מושחר ועור נאפה",
+          "storeName": "סקנדי ליין רהיטים",
+          "quantity": 1,
+          "unitPrice": 2900
+        },
+        {
+          "productId": "prod-tile-microcement",
+          "productName": "אריחי מיקרוצמנט חם 120×120 (30 מ\"ר)",
+          "storeName": "אריחי ארץ ושיש",
+          "quantity": 30,
+          "unitPrice": 245
+        },
+        {
+          "productId": "prod-lamp-linear",
+          "productName": "גוף תאורה לינארי שחור מט 180 ס\"מ",
+          "storeName": "אור וצל תאורה",
+          "quantity": 1,
+          "unitPrice": 2650
+        }
+      ]
+    },
+    {
+      "id": "set-ikea-nordic",
+      "name": "סט איקאה מודולרי חכם לבית",
+      "subtitle": "מטבח METOD, ספת KIVIK, שולחן אלון ותאורת במבוק באספקה מהירה ותקציב חסכוני",
+      "styleLabel": "שוודי חכם",
+      "totalPrice": 29070,
+      "imageUrl": "/src/assets/images/set_scandinavian_light_1796038259670.jpg",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "roomFocus": "סלון ומטבח מלא",
+      "wallColorHex": "#F4F3EF",
+      "floorMaterial": "פרקט אלון טבעי או אריחי מיקרוצמנט בהירים",
+      "items": [
+        {
+          "productId": "prod-ikea-kitchen-metod",
+          "productName": "מערכת מטבח METOD לבן מט ואלון (340 ס\"מ)",
+          "storeName": "איקאה (IKEA)",
+          "quantity": 1,
+          "unitPrice": 19800
+        },
+        {
+          "productId": "prod-ikea-sofa-kivik",
+          "productName": "ספת KIVIK תלת-מושבית פשתן חול",
+          "storeName": "איקאה (IKEA)",
+          "quantity": 1,
+          "unitPrice": 3990
+        },
+        {
+          "productId": "prod-ikea-dining-morbylanga",
+          "productName": "שולחן אוכל MÖRBYLÅNGA פורניר אלון 200×95",
+          "storeName": "איקאה (IKEA)",
+          "quantity": 1,
+          "unitPrice": 4290
+        },
+        {
+          "productId": "prod-ikea-lamp-sinnerlig",
+          "productName": "גוף תאורה תלוי SINNERLIG במבוק ארוג 50 ס\"מ",
+          "storeName": "איקאה (IKEA)",
+          "quantity": 2,
+          "unitPrice": 495
+        }
+      ]
+    },
+    {
+      "id": "set-chains-signature",
+      "name": "סט הרשתות המלא — ביתילי, נגב ומחסני תאורה",
+      "subtitle": "ספת MILANO, פינת אוכל ונציה, ריצוף נגב 120×120 ושטיח Zara Home",
+      "styleLabel": "מודרני חם · רשתות",
+      "totalPrice": 34400,
+      "imageUrl": "/src/assets/images/set_mediterranean_stone_1796038260009.jpg",
+      "suitableFor": [
+        "contractor",
+        "renovation"
+      ],
+      "roomFocus": "סלון, פינת אוכל וריצוף",
+      "wallColorHex": "#EFECE6",
+      "floorMaterial": "אריח Limestone מט 120×120 (נגב קרמיקה)",
+      "items": [
+        {
+          "productId": "prod-betili-sofa-milano",
+          "productName": "ספת 3 מושבים MILANO פשתן טבעי (ביתילי)",
+          "storeName": "ביתילי (Betili)",
+          "quantity": 1,
+          "unitPrice": 9490
+        },
+        {
+          "productId": "prod-betili-dining-venice",
+          "productName": "שולחן אוכל אלון טבעי 200×95 — סדרת ונציה",
+          "storeName": "ביתילי (Betili)",
+          "quantity": 1,
+          "unitPrice": 6990
+        },
+        {
+          "productId": "prod-negev-tile-limestone",
+          "productName": "אריח פורצלן Limestone מט 120×120 (נגב)",
+          "storeName": "נגב קרמיקה (Negev)",
+          "quantity": 58,
+          "unitPrice": 249
+        },
+        {
+          "productId": "prod-zara-rug-jute",
+          "productName": "שטיח יוטה וצמר ארוג 200×300 (Zara Home)",
+          "storeName": "זארה הום (Zara Home)",
+          "quantity": 1,
+          "unitPrice": 1990
+        },
+        {
+          "productId": "prod-mt-pendant-trio",
+          "productName": "שלישיית גופי תאורה פליז וכדורי אופל (מחסני תאורה)",
+          "storeName": "מחסני תאורה",
+          "quantity": 1,
+          "unitPrice": 1490
+        }
+      ]
+    }
+  ],
+  "apartments": [
+    {
+      "id": "apt-12b",
+      "title": "דירה 12 ב' — מגדלי הים התיכון",
+      "projectName": "מגדלי הים התיכון · שלב ב׳",
+      "type": "contractor",
+      "residentName": "משפחת כהן",
+      "contractorName": "אביב בנייה ויזמות",
+      "budgetLimit": 75000,
+      "cutoffDate": "2026-12-30",
+      "areaSqm": 118,
+      "roomsCount": 4,
+      "residentAccessMode": "purchase_and_select"
+    },
+    {
+      "id": "apt-4a",
+      "title": "דירה 4 א' — רחוב בלפור, תל אביב",
+      "projectName": "שיפוץ עומק בשימור · בלפור 22",
+      "type": "renovation",
+      "residentName": "דנה ויוסי לוי",
+      "contractorName": "אביב בנייה ויזמות",
+      "budgetLimit": 115000,
+      "cutoffDate": "2027-01-15",
+      "areaSqm": 96,
+      "roomsCount": 3.5,
+      "residentAccessMode": "purchase_and_select"
+    },
+    {
+      "id": "apt-8c",
+      "title": "דירה 8 ג' — שדרות האלונים",
+      "projectName": "פרויקט פארק האלונים",
+      "type": "contractor",
+      "residentName": "רועי מזרחי",
+      "contractorName": "אביב בנייה ויזמות",
+      "budgetLimit": 55000,
+      "cutoffDate": "2026-12-22",
+      "areaSqm": 105,
+      "roomsCount": 4,
+      "residentAccessMode": "select_only"
+    }
+  ],
+  "homeInventory": [
+    {
+      "id": "inv-1",
+      "apartmentId": "apt-12b",
+      "room": "סלון",
+      "productId": "prod-tile-limestone",
+      "productName": "אריחי ריצוף אבן גיר 120×120",
+      "sku": "TZ-FL-900",
+      "storeName": "אבן ושיש צור",
+      "category": "ריצוף וחיפוי",
+      "quantity": 55,
+      "unitPrice": 265,
+      "status": "installed",
+      "updatedAt": "2026-11-24T10:00:00Z"
+    },
+    {
+      "id": "inv-2",
+      "apartmentId": "apt-12b",
+      "room": "סלון",
+      "productId": "prod-sofa-linen",
+      "productName": "ספת פשתן מודולרית 3 מושבים",
+      "sku": "NV-SF-401",
+      "storeName": "אולפן ריהוט נווה",
+      "category": "ריהוט",
+      "quantity": 1,
+      "unitPrice": 11800,
+      "status": "ordered",
+      "updatedAt": "2026-11-26T14:20:00Z"
+    },
+    {
+      "id": "inv-3",
+      "apartmentId": "apt-12b",
+      "room": "פינת אוכל",
+      "productId": "prod-lamp-brass",
+      "productName": "מנורת תלייה כיפה פליז מוברש",
+      "sku": "OR-LP-104",
+      "storeName": "אור וצל תאורה",
+      "category": "תאורה",
+      "quantity": 2,
+      "unitPrice": 1950,
+      "status": "in_transit",
+      "updatedAt": "2026-11-28T09:15:00Z"
+    },
+    {
+      "id": "inv-4",
+      "apartmentId": "apt-4a",
+      "room": "מטבח",
+      "productId": "prod-kitchen-smoked",
+      "productName": "מערכת מטבח אלון מעושן ואי טרצו",
+      "sku": "GL-KT-550",
+      "storeName": "נגריית הגליל",
+      "category": "מטבח ונגרות",
+      "quantity": 1,
+      "unitPrice": 44500,
+      "status": "ordered",
+      "updatedAt": "2026-11-25T16:40:00Z"
+    },
+    {
+      "id": "inv-5",
+      "apartmentId": "apt-4a",
+      "room": "סלון",
+      "productId": "prod-window-belgian",
+      "productName": "פרופיל חלון אלומיניום דק בידוד כפול",
+      "sku": "MS-WN-912",
+      "storeName": "מסגרות אור וחלון",
+      "category": "דלתות וחלונות",
+      "quantity": 2,
+      "unitPrice": 6800,
+      "status": "installed",
+      "updatedAt": "2026-11-22T11:30:00Z"
+    }
+  ],
+  "changeRequests": [
+    {
+      "id": "chg-101",
+      "apartmentId": "apt-12b",
+      "apartmentTitle": "דירה 12 ב' — מגדלי הים התיכון",
+      "residentName": "משפחת כהן",
+      "changeType": "שדרוג ריצוף",
+      "title": "שדרוג ריצוף סלון ל-120×120 אבן גיר",
+      "description": "החלפת ריצוף הסטנדרט של הקבלן (80×80) באריחי אבן גיר מט 120×120 כולל פנלים שקועים.",
+      "storeName": "אבן ושיש צור",
+      "estimatedCost": 14575,
+      "status": "approved",
+      "procurementStatus": "installed",
+      "contractorNote": "אושר בתיאום עם מנהל העבודה, סופק והותקן בשטח.",
+      "createdAt": "2026-11-18T08:30:00Z",
+      "updatedAt": "2026-11-24T10:00:00Z"
+    },
+    {
+      "id": "chg-102",
+      "apartmentId": "apt-12b",
+      "apartmentTitle": "דירה 12 ב' — מגדלי הים התיכון",
+      "residentName": "משפחת כהן",
+      "changeType": "הזזת נקודת תאורה",
+      "title": "תוספת גופי פליז מעל אי ופינת אוכל",
+      "description": "הזזת נקודת מאור מרכזית ב-45 ס\"מ מערבה והתקנת זוג גופי כיפה פליז תוך שמירה על מיקום התריסים.",
+      "storeName": "אור וצל תאורה",
+      "estimatedCost": 3900,
+      "status": "approved",
+      "procurementStatus": "delivered_to_site",
+      "contractorNote": "הוזמן מאור וצל תאורה, ממתין לחשמלאי לגמר תקרה.",
+      "createdAt": "2026-11-20T12:10:00Z",
+      "updatedAt": "2026-11-28T09:15:00Z"
+    },
+    {
+      "id": "chg-103",
+      "apartmentId": "apt-4a",
+      "apartmentTitle": "דירה 4 א' — רחוב בלפור, תל אביב",
+      "residentName": "דנה ויוסי לוי",
+      "changeType": "שינוי נגרות מטבח",
+      "title": "הזמנת מערכת מטבח אלון מעושן + אי",
+      "description": "מערכת מטבח מלאה בתיאום קו החלון הצפוני וללא פגיעה בקיר הנושא.",
+      "storeName": "נגריית הגליל",
+      "estimatedCost": 44500,
+      "status": "pending",
+      "procurementStatus": "ordered_from_store",
+      "contractorNote": "בבדיקת תיאום נקודות מים וניקוז מול תוכנית אינסטלציה.",
+      "createdAt": "2026-11-27T15:00:00Z",
+      "updatedAt": "2026-11-27T15:00:00Z"
+    },
+    {
+      "id": "chg-104",
+      "apartmentId": "apt-8c",
+      "apartmentTitle": "דירה 8 ג' — שדרות האלונים",
+      "residentName": "רועי מזרחי",
+      "changeType": "דלתות וחלונות",
+      "title": "החלפת 3 דלתות פנים לדלתות קו אפס אקוסטיות",
+      "description": "שמירה על מפתחים מקוריים של הקבלן תוך שדרוג למשקוף סמוי ובידוד אקוסטי.",
+      "storeName": "מסגרות אור וחלון",
+      "estimatedCost": 10350,
+      "status": "pending",
+      "procurementStatus": "not_ordered",
+      "contractorNote": "ממתין לאישור קבלן ושליחת הזמנה לחנות.",
+      "createdAt": "2026-11-29T11:20:00Z",
+      "updatedAt": "2026-11-29T11:20:00Z"
+    }
+  ],
+  "visualizations": [],
+  "users": [
+    {
+      "id": "usr-3e0bb0cf",
+      "name": "מיכאל סבח",
+      "email": "m0506205059@gmail.com",
+      "role": "resident",
+      "apartmentId": "apt-12b",
+      "passwordHash": "756ed084ccd8f83504d580766a9493e7:7513accd2569271548d422bb1e4028002dce8ca26e3bf50318dfaa5542eca4f1117e66e4043badd8006aa8bf115a6386e128668c75fbb1a811a442310bb9acc9",
+      "createdAt": "2026-11-30T11:42:32.839Z"
+    }
+  ],
+  "favorites": [
+    {
+      "id": "fav-seed-1",
+      "userId": "seed-res-cohen",
+      "apartmentId": "apt-12b",
+      "kind": "product",
+      "itemId": "prod-sofa-linen",
+      "itemName": "ספת פשתן מודולרית 3 מושבים",
+      "savedPrice": 11800,
+      "savedStock": 9,
+      "createdAt": "2026-11-26T09:10:00Z"
+    },
+    {
+      "id": "fav-seed-2",
+      "userId": "seed-res-levi",
+      "apartmentId": "apt-4a",
+      "kind": "product",
+      "itemId": "prod-sofa-linen",
+      "itemName": "ספת פשתן מודולרית 3 מושבים",
+      "savedPrice": 11800,
+      "savedStock": 9,
+      "createdAt": "2026-11-27T11:20:00Z"
+    },
+    {
+      "id": "fav-seed-3",
+      "userId": "seed-res-mizrahi",
+      "apartmentId": "apt-8c",
+      "kind": "product",
+      "itemId": "prod-sofa-linen",
+      "itemName": "ספת פשתן מודולרית 3 מושבים",
+      "savedPrice": 11800,
+      "savedStock": 9,
+      "createdAt": "2026-11-29T16:40:00Z"
+    },
+    {
+      "id": "fav-seed-4",
+      "userId": "seed-res-cohen",
+      "apartmentId": "apt-12b",
+      "kind": "product",
+      "itemId": "prod-rug-wool",
+      "itemName": "שטיח צמר באריגה שטוחה 200×300",
+      "savedPrice": 3800,
+      "savedStock": 0,
+      "createdAt": "2026-11-28T13:15:00Z"
+    },
+    {
+      "id": "fav-seed-5",
+      "userId": "seed-res-levi",
+      "apartmentId": "apt-4a",
+      "kind": "product",
+      "itemId": "prod-rug-wool",
+      "itemName": "שטיח צמר באריגה שטוחה 200×300",
+      "savedPrice": 3800,
+      "savedStock": 0,
+      "createdAt": "2026-11-30T10:05:00Z"
+    },
+    {
+      "id": "fav-seed-6",
+      "userId": "seed-res-cohen",
+      "apartmentId": "apt-12b",
+      "kind": "product",
+      "itemId": "prod-table-oak",
+      "itemName": "שולחן אוכל אלון בהיר 6 סועדים",
+      "savedPrice": 7400,
+      "savedStock": 6,
+      "createdAt": "2026-11-25T15:00:00Z"
+    },
+    {
+      "id": "fav-seed-7",
+      "userId": "seed-res-cohen",
+      "apartmentId": "apt-12b",
+      "kind": "product",
+      "itemId": "prod-ikea-sofa-kivik",
+      "itemName": "ספת KIVIK תלת-מושבית פשתן חול (IKEA)",
+      "savedPrice": 3990,
+      "savedStock": 24,
+      "createdAt": "2026-11-28T10:30:00Z"
+    },
+    {
+      "id": "fav-seed-8",
+      "userId": "seed-res-levi",
+      "apartmentId": "apt-4a",
+      "kind": "product",
+      "itemId": "prod-ikea-sofa-kivik",
+      "itemName": "ספת KIVIK תלת-מושבית פשתן חול (IKEA)",
+      "savedPrice": 3990,
+      "savedStock": 24,
+      "createdAt": "2026-11-29T14:00:00Z"
+    },
+    {
+      "id": "fav-seed-9",
+      "userId": "seed-res-mizrahi",
+      "apartmentId": "apt-8c",
+      "kind": "product",
+      "itemId": "prod-ikea-soderhamn",
+      "itemName": "ספת SÖDERHAMN מודולרית 3 מושבים עם שזלונג (IKEA)",
+      "savedPrice": 4495,
+      "savedStock": 16,
+      "createdAt": "2026-11-30T08:45:00Z"
+    },
+    {
+      "id": "fav-seed-10",
+      "userId": "seed-res-cohen",
+      "apartmentId": "apt-12b",
+      "kind": "product",
+      "itemId": "prod-ikea-besta-tv",
+      "itemName": "מזנון טלוויזיה BESTÅ אלון לבן 180×42 (IKEA)",
+      "savedPrice": 1695,
+      "savedStock": 28,
+      "createdAt": "2026-11-30T11:30:00Z"
+    },
+    {
+      "id": "fav-seed-11",
+      "userId": "seed-res-levi",
+      "apartmentId": "apt-4a",
+      "kind": "product",
+      "itemId": "prod-cabinet-oak",
+      "itemName": "ספריית קיר ונגרות סלון אלון טבעי",
+      "savedPrice": 16200,
+      "savedStock": 0,
+      "createdAt": "2026-11-27T09:00:00Z"
+    },
+    {
+      "id": "fav-seed-12",
+      "userId": "seed-res-cohen",
+      "apartmentId": "apt-12b",
+      "kind": "product",
+      "itemId": "prod-cabinet-oak",
+      "itemName": "ספריית קיר ונגרות סלון אלון טבעי",
+      "savedPrice": 16200,
+      "savedStock": 0,
+      "createdAt": "2026-11-29T18:10:00Z"
+    },
+    {
+      "id": "fav-seed-13",
+      "userId": "seed-res-mizrahi",
+      "apartmentId": "apt-8c",
+      "kind": "product",
+      "itemId": "prod-kitchen-smoked",
+      "itemName": "מערכת מטבח אלון מעושן ואי טרצו",
+      "savedPrice": 44500,
+      "savedStock": 4,
+      "createdAt": "2026-11-28T17:00:00Z"
+    },
+    {
+      "id": "fav-seed-14",
+      "userId": "seed-res-cohen",
+      "apartmentId": "apt-12b",
+      "kind": "product",
+      "itemId": "prod-lamp-brass",
+      "itemName": "מנורת תלייה כיפה פליז מוברש",
+      "savedPrice": 1950,
+      "savedStock": 22,
+      "createdAt": "2026-11-27T12:00:00Z"
+    },
+    {
+      "id": "fav-seed-15",
+      "userId": "seed-res-levi",
+      "apartmentId": "apt-4a",
+      "kind": "product",
+      "itemId": "prod-lamp-linear",
+      "itemName": "גוף תאורה לינארי שחור מט 180 ס\"מ",
+      "savedPrice": 2650,
+      "savedStock": 16,
+      "createdAt": "2026-11-29T13:40:00Z"
+    },
+    {
+      "id": "fav-seed-16",
+      "userId": "seed-res-cohen",
+      "apartmentId": "apt-12b",
+      "kind": "product",
+      "itemId": "prod-tile-limestone",
+      "itemName": "אריחי ריצוף אבן גיר 120×120",
+      "savedPrice": 265,
+      "savedStock": 420,
+      "createdAt": "2026-11-26T16:10:00Z"
+    },
+    {
+      "id": "fav-seed-17",
+      "userId": "seed-res-mizrahi",
+      "apartmentId": "apt-8c",
+      "kind": "product",
+      "itemId": "prod-door-flush",
+      "itemName": "דלת פנים בקו אפס אקוסטית אלון",
+      "savedPrice": 3450,
+      "savedStock": 18,
+      "createdAt": "2026-11-29T10:20:00Z"
+    }
+  ],
+  "notifications": [],
+  "annotations": [
+    {
+      "id": "ann-12b-switch-entry",
+      "apartmentId": "apt-12b",
+      "kind": "switch",
+      "subtype": "double_switch",
+      "label": "מפסק כניסה כפול (סלון + מסדרון)",
+      "xCm": 430,
+      "yCm": 145,
+      "heightCm": 110,
+      "circuitCode": "L1",
+      "updatedByName": "אביב בנייה ויזמות",
+      "updatedByRole": "contractor",
+      "updatedAt": "2026-11-28T09:00:00Z"
+    },
+    {
+      "id": "ann-12b-outlet-tv",
+      "apartmentId": "apt-12b",
+      "kind": "outlet",
+      "subtype": "network_outlet",
+      "label": "שקע כוח כפול + תקשורת TV",
+      "xCm": 260,
+      "yCm": 410,
+      "heightCm": 45,
+      "circuitCode": "C2",
+      "updatedByName": "משפחת כהן",
+      "updatedByRole": "resident",
+      "updatedAt": "2026-11-28T10:15:00Z"
+    },
+    {
+      "id": "ann-12b-light-center",
+      "apartmentId": "apt-12b",
+      "kind": "lighting",
+      "subtype": "ceiling_light",
+      "label": "נקודת מאור מרכזית סלון",
+      "xCm": 270,
+      "yCm": 210,
+      "heightCm": 265,
+      "circuitCode": "L1",
+      "updatedByName": "אביב בנייה ויזמות",
+      "updatedByRole": "contractor",
+      "updatedAt": "2026-11-28T09:00:00Z"
+    },
+    {
+      "id": "ann-12b-light-dining",
+      "apartmentId": "apt-12b",
+      "kind": "lighting",
+      "subtype": "ceiling_light",
+      "label": "גוף תלייה מעל פינת אוכל",
+      "xCm": 120,
+      "yCm": 130,
+      "heightCm": 265,
+      "circuitCode": "L2",
+      "updatedByName": "משפחת כהן",
+      "updatedByRole": "resident",
+      "updatedAt": "2026-11-28T11:30:00Z"
+    },
+    {
+      "id": "ann-4a-outlet-island",
+      "apartmentId": "apt-4a",
+      "kind": "outlet",
+      "subtype": "double_outlet",
+      "label": "שקע כוח כפול לאי מטבח",
+      "xCm": 200,
+      "yCm": 260,
+      "heightCm": 90,
+      "circuitCode": "C4",
+      "updatedByName": "דנה ויוסי לוי",
+      "updatedByRole": "resident",
+      "updatedAt": "2026-11-27T14:00:00Z"
+    },
+    {
+      "id": "ann-4a-light-linear",
+      "apartmentId": "apt-4a",
+      "kind": "lighting",
+      "subtype": "linear_led",
+      "label": "תאורה לינארית מעל אי",
+      "xCm": 200,
+      "yCm": 220,
+      "heightCm": 265,
+      "circuitCode": "L3",
+      "updatedByName": "אביב בנייה ויזמות",
+      "updatedByRole": "contractor",
+      "updatedAt": "2026-11-27T14:15:00Z"
+    }
+  ],
+  "guestOrders": [],
+  "milestones": [
+    {
+      "id": "ms-12b-1",
+      "apartmentId": "apt-12b",
+      "title": "סיום עבודות טיח פנים והכנות אינסטלציה",
+      "description": "בדיקת קירות ישרים, נקודות מים בחדרי רחצה ומטבח ואישור מפקח בנייה לפני ריצוף.",
+      "category": "construction",
+      "audience": "contractor",
+      "status": "completed",
+      "date": "2026-11-26",
+      "startTime": "08:30",
+      "endTime": "11:30",
+      "location": "מגדלי הים התיכון · קומה 12, דירה 12 ב׳",
+      "reminderHours": 24,
+      "residentConfirmed": true,
+      "createdByName": "אביב בנייה ויזמות",
+      "createdByRole": "contractor",
+      "createdAt": "2026-11-10T08:00:00Z",
+      "updatedAt": "2026-11-26T12:00:00Z"
+    },
+    {
+      "id": "ms-12b-2",
+      "apartmentId": "apt-12b",
+      "title": "מועד אחרון לאישור סופי של תוכנית חשמל ותאורה",
+      "description": "נעילת מיקומי שקעים, מפסקים ונקודות מאור בסלון ובמטבח (כולל גופי הפליז מעל האי) לפני סגירת תקרת גבס.",
+      "category": "tenant_deadline",
+      "audience": "both",
+      "status": "in_progress",
+      "date": "2026-12-05",
+      "startTime": "10:00",
+      "endTime": "12:00",
+      "location": "משרד שינויי דיירים · מגדלי הים התיכון",
+      "reminderHours": 48,
+      "residentConfirmed": false,
+      "createdByName": "אביב בנייה ויזמות",
+      "createdByRole": "contractor",
+      "createdAt": "2026-11-18T09:00:00Z",
+      "updatedAt": "2026-11-29T10:00:00Z"
+    },
+    {
+      "id": "ms-12b-3",
+      "apartmentId": "apt-12b",
+      "title": "סיור שטח ומדידת מטבח לייצור (נגריית הגליל)",
+      "description": "מדידת לייזר מדויקת לאחר טיח וריצוף לאישור מידות האי והארונות הגבוהים.",
+      "category": "inspection",
+      "audience": "both",
+      "status": "scheduled",
+      "date": "2026-12-10",
+      "startTime": "09:30",
+      "endTime": "11:00",
+      "location": "דירה 12 ב׳ · מגדלי הים התיכון",
+      "reminderHours": 24,
+      "residentConfirmed": true,
+      "createdByName": "אביב בנייה ויזמות",
+      "createdByRole": "contractor",
+      "createdAt": "2026-11-20T09:00:00Z",
+      "updatedAt": "2026-11-28T11:00:00Z"
+    },
+    {
+      "id": "ms-12b-4",
+      "apartmentId": "apt-12b",
+      "title": "מועד חתך לבחירת דלתות פנים וגווני צבע",
+      "description": "הגשת בחירת דגם דלתות פנים, ידיות וגוון קירות סופי במערכת myhome.",
+      "category": "tenant_deadline",
+      "audience": "resident",
+      "status": "scheduled",
+      "date": "2026-12-16",
+      "startTime": "16:00",
+      "endTime": "17:00",
+      "location": "הגשה דיגיטלית בפורטל הדיירים",
+      "reminderHours": 72,
+      "residentConfirmed": false,
+      "createdByName": "אביב בנייה ויזמות",
+      "createdByRole": "contractor",
+      "createdAt": "2026-11-20T10:00:00Z",
+      "updatedAt": "2026-11-20T10:00:00Z"
+    },
+    {
+      "id": "ms-12b-5",
+      "apartmentId": "apt-12b",
+      "title": "אספקת גופי תאורה והתקנת הנמכת מיזוג וגבס",
+      "description": "קליטת גופי תאורה מאור וצל תאורה ותיאום התקנה מול החשמלאי ומנהל העבודה.",
+      "category": "delivery",
+      "audience": "both",
+      "status": "scheduled",
+      "date": "2026-12-22",
+      "startTime": "08:00",
+      "endTime": "13:00",
+      "location": "חניון פריקה קומה -1 · מגדלי הים התיכון",
+      "reminderHours": 24,
+      "residentConfirmed": false,
+      "createdByName": "משפחת כהן",
+      "createdByRole": "resident",
+      "createdAt": "2026-11-28T12:30:00Z",
+      "updatedAt": "2026-11-28T12:30:00Z"
+    },
+    {
+      "id": "ms-12b-6",
+      "apartmentId": "apt-12b",
+      "title": "מסירה ראשונית ופרוטוקול בדק בית עם המהנדס",
+      "description": "בדיקת מערכות חשמל, אינסטלציה, אלומיניום וריצוף ורישום ליקויים טרם מסירת מפתח.",
+      "category": "handover",
+      "audience": "both",
+      "status": "scheduled",
+      "date": "2027-01-14",
+      "startTime": "10:30",
+      "endTime": "12:30",
+      "location": "דירה 12 ב׳ · מגדלי הים התיכון",
+      "reminderHours": 48,
+      "residentConfirmed": false,
+      "createdByName": "אביב בנייה ויזמות",
+      "createdByRole": "contractor",
+      "createdAt": "2026-11-20T10:30:00Z",
+      "updatedAt": "2026-11-20T10:30:00Z"
+    },
+    {
+      "id": "ms-4a-1",
+      "apartmentId": "apt-4a",
+      "title": "פירוק מטבח קיים והכנת קווי ניקוז וחשמל",
+      "description": "שלב פירוק והכנת תשתיות לקראת התקנת מערכת המטבח אלון מעושן ואי טרצו.",
+      "category": "construction",
+      "audience": "contractor",
+      "status": "in_progress",
+      "date": "2026-12-03",
+      "startTime": "08:00",
+      "endTime": "16:00",
+      "location": "רחוב בלפור, תל אביב · דירה 4 א׳",
+      "reminderHours": 24,
+      "residentConfirmed": true,
+      "createdByName": "אביב בנייה ויזמות",
+      "createdByRole": "contractor",
+      "createdAt": "2026-11-22T09:00:00Z",
+      "updatedAt": "2026-11-30T09:00:00Z"
+    },
+    {
+      "id": "ms-4a-2",
+      "apartmentId": "apt-4a",
+      "title": "מועד אחרון לאישור תוכנית נגרות ומשטח שיש",
+      "description": "חתימה סופית על שרטוטי נגריית הגליל להבטחת אספקה בזמן לסיום השיפוץ.",
+      "category": "tenant_deadline",
+      "audience": "both",
+      "status": "scheduled",
+      "date": "2026-12-09",
+      "startTime": "11:00",
+      "endTime": "12:30",
+      "location": "אולם התצוגה · נגריית הגליל / אונליין",
+      "reminderHours": 48,
+      "residentConfirmed": false,
+      "createdByName": "אביב בנייה ויזמות",
+      "createdByRole": "contractor",
+      "createdAt": "2026-11-24T09:00:00Z",
+      "updatedAt": "2026-11-24T09:00:00Z"
+    },
+    {
+      "id": "ms-4a-3",
+      "apartmentId": "apt-4a",
+      "title": "אספקת חלונות אלומיניום דק וביקורת איטום",
+      "description": "התקנת פרופילי בלגי דקים ובדיקת הצפה/אטימות בחלון הסלון הראשי.",
+      "category": "delivery",
+      "audience": "both",
+      "status": "scheduled",
+      "date": "2026-12-18",
+      "startTime": "09:00",
+      "endTime": "14:00",
+      "location": "רחוב בלפור, תל אביב · דירה 4 א׳",
+      "reminderHours": 24,
+      "residentConfirmed": false,
+      "createdByName": "דנה ויוסי לוי",
+      "createdByRole": "resident",
+      "createdAt": "2026-11-27T15:00:00Z",
+      "updatedAt": "2026-11-27T15:00:00Z"
+    },
+    {
+      "id": "ms-8c-1",
+      "apartmentId": "apt-8c",
+      "title": "נעילת בחירת דלתות פנים אקוסטיות וריצוף",
+      "description": "תאריך יעד לדייר לאישור מפרט דלתות קו אפס אקוסטיות וריצוף חדרים.",
+      "category": "tenant_deadline",
+      "audience": "both",
+      "status": "scheduled",
+      "date": "2026-12-12",
+      "startTime": "14:00",
+      "endTime": "15:30",
+      "location": "שדרות האלונים · משרד מכירות ושינויי דיירים",
+      "reminderHours": 48,
+      "residentConfirmed": false,
+      "createdByName": "אביב בנייה ויזמות",
+      "createdByRole": "contractor",
+      "createdAt": "2026-11-25T10:00:00Z",
+      "updatedAt": "2026-11-25T10:00:00Z"
+    },
+    {
+      "id": "ms-8c-2",
+      "apartmentId": "apt-8c",
+      "title": "יציקת מדה מתפלסת ובדיקת מפלסי רצפה",
+      "description": "הכנת תשתית ישרה להנחת פרקט ודלתות קו אפס בכל חדרי הדירה.",
+      "category": "construction",
+      "audience": "contractor",
+      "status": "scheduled",
+      "date": "2026-12-21",
+      "startTime": "07:30",
+      "endTime": "13:00",
+      "location": "שדרות האלונים · דירה 8 ג׳",
+      "reminderHours": 24,
+      "residentConfirmed": false,
+      "createdByName": "אביב בנייה ויזמות",
+      "createdByRole": "contractor",
+      "createdAt": "2026-11-25T10:15:00Z",
+      "updatedAt": "2026-11-25T10:15:00Z"
+    }
+  ],
+  "plannerPlacements": [
+    {
+      "id": "pl-1",
+      "productId": "prod-sofa-linen",
+      "storeId": "store-furniture",
+      "apartmentId": "apt-12b",
+      "roomType": "living",
+      "source": "drag_drop",
+      "actorName": "משפחת כהן",
+      "createdAt": "2026-11-27T10:15:00Z"
+    },
+    {
+      "id": "pl-2",
+      "productId": "prod-sofa-linen",
+      "storeId": "store-furniture",
+      "apartmentId": "apt-4a",
+      "roomType": "living",
+      "source": "mall_send",
+      "actorName": "דנה ויוסי לוי",
+      "createdAt": "2026-11-28T14:20:00Z"
+    },
+    {
+      "id": "pl-3",
+      "productId": "prod-sofa-linen",
+      "storeId": "store-furniture",
+      "apartmentId": "apt-8c",
+      "roomType": "living",
+      "source": "drag_drop",
+      "actorName": "רועי מזרחי",
+      "createdAt": "2026-11-29T11:05:00Z"
+    },
+    {
+      "id": "pl-4",
+      "productId": "prod-sofa-linen",
+      "storeId": "store-furniture",
+      "apartmentId": "apt-12b",
+      "roomType": "living",
+      "source": "qr_scan",
+      "actorName": "משפחת כהן",
+      "createdAt": "2026-11-30T09:40:00Z"
+    },
+    {
+      "id": "pl-5",
+      "productId": "prod-table-oak",
+      "storeId": "store-furniture",
+      "apartmentId": "apt-12b",
+      "roomType": "kitchen",
+      "source": "drag_drop",
+      "actorName": "משפחת כהן",
+      "createdAt": "2026-11-27T11:30:00Z"
+    },
+    {
+      "id": "pl-6",
+      "productId": "prod-table-oak",
+      "storeId": "store-furniture",
+      "apartmentId": "apt-4a",
+      "roomType": "kitchen",
+      "source": "drag_drop",
+      "actorName": "דנה ויוסי לוי",
+      "createdAt": "2026-11-29T16:15:00Z"
+    },
+    {
+      "id": "pl-7",
+      "productId": "prod-chair-boucle",
+      "storeId": "store-furniture",
+      "apartmentId": "apt-12b",
+      "roomType": "living",
+      "source": "drag_drop",
+      "actorName": "משפחת כהן",
+      "createdAt": "2026-11-28T09:00:00Z"
+    },
+    {
+      "id": "pl-8",
+      "productId": "prod-rug-wool",
+      "storeId": "store-furniture",
+      "apartmentId": "apt-12b",
+      "roomType": "living",
+      "source": "drag_drop",
+      "actorName": "משפחת כהן",
+      "createdAt": "2026-11-28T13:30:00Z"
+    },
+    {
+      "id": "pl-9",
+      "productId": "prod-rug-wool",
+      "storeId": "store-furniture",
+      "apartmentId": "apt-4a",
+      "roomType": "living",
+      "source": "mall_send",
+      "actorName": "דנה ויוסי לוי",
+      "createdAt": "2026-11-30T10:20:00Z"
+    },
+    {
+      "id": "pl-10",
+      "productId": "prod-ikea-sofa-kivik",
+      "storeId": "store-ikea",
+      "apartmentId": "apt-12b",
+      "roomType": "living",
+      "source": "drag_drop",
+      "actorName": "משפחת כהן",
+      "createdAt": "2026-11-28T10:45:00Z"
+    },
+    {
+      "id": "pl-11",
+      "productId": "prod-ikea-sofa-kivik",
+      "storeId": "store-ikea",
+      "apartmentId": "apt-4a",
+      "roomType": "living",
+      "source": "drag_drop",
+      "actorName": "דנה ויוסי לוי",
+      "createdAt": "2026-11-29T14:10:00Z"
+    },
+    {
+      "id": "pl-12",
+      "productId": "prod-ikea-sofa-kivik",
+      "storeId": "store-ikea",
+      "apartmentId": "apt-8c",
+      "roomType": "living",
+      "source": "mall_send",
+      "actorName": "רועי מזרחי",
+      "createdAt": "2026-11-30T08:50:00Z"
+    },
+    {
+      "id": "pl-13",
+      "productId": "prod-ikea-soderhamn",
+      "storeId": "store-ikea",
+      "apartmentId": "apt-8c",
+      "roomType": "living",
+      "source": "drag_drop",
+      "actorName": "רועי מזרחי",
+      "createdAt": "2026-11-30T09:00:00Z"
+    },
+    {
+      "id": "pl-14",
+      "productId": "prod-ikea-besta-tv",
+      "storeId": "store-ikea",
+      "apartmentId": "apt-12b",
+      "roomType": "living",
+      "source": "drag_drop",
+      "actorName": "משפחת כהן",
+      "createdAt": "2026-11-30T11:45:00Z"
+    },
+    {
+      "id": "pl-15",
+      "productId": "prod-ikea-besta-tv",
+      "storeId": "store-ikea",
+      "apartmentId": "apt-4a",
+      "roomType": "living",
+      "source": "qr_scan",
+      "actorName": "דנה ויוסי לוי",
+      "createdAt": "2026-11-30T15:10:00Z"
+    },
+    {
+      "id": "pl-16",
+      "productId": "prod-ikea-malm-bed",
+      "storeId": "store-ikea",
+      "apartmentId": "apt-12b",
+      "roomType": "bedroom",
+      "source": "drag_drop",
+      "actorName": "משפחת כהן",
+      "createdAt": "2026-11-30T16:00:00Z"
+    },
+    {
+      "id": "pl-17",
+      "productId": "prod-kitchen-smoked",
+      "storeId": "store-carpentry",
+      "apartmentId": "apt-4a",
+      "roomType": "kitchen",
+      "source": "drag_drop",
+      "actorName": "דנה ויוסי לוי",
+      "createdAt": "2026-11-27T15:30:00Z"
+    },
+    {
+      "id": "pl-18",
+      "productId": "prod-cabinet-oak",
+      "storeId": "store-carpentry",
+      "apartmentId": "apt-12b",
+      "roomType": "living",
+      "source": "mall_send",
+      "actorName": "משפחת כהן",
+      "createdAt": "2026-11-29T18:20:00Z"
+    },
+    {
+      "id": "pl-19",
+      "productId": "prod-cabinet-oak",
+      "storeId": "store-carpentry",
+      "apartmentId": "apt-4a",
+      "roomType": "living",
+      "source": "drag_drop",
+      "actorName": "דנה ויוסי לוי",
+      "createdAt": "2026-11-30T12:00:00Z"
+    },
+    {
+      "id": "pl-20",
+      "productId": "prod-lamp-brass",
+      "storeId": "store-lighting",
+      "apartmentId": "apt-12b",
+      "roomType": "kitchen",
+      "source": "drag_drop",
+      "actorName": "משפחת כהן",
+      "createdAt": "2026-11-28T12:15:00Z"
+    },
+    {
+      "id": "pl-21",
+      "productId": "prod-lamp-linear",
+      "storeId": "store-lighting",
+      "apartmentId": "apt-4a",
+      "roomType": "kitchen",
+      "source": "drag_drop",
+      "actorName": "דנה ויוסי לוי",
+      "createdAt": "2026-11-29T14:00:00Z"
+    },
+    {
+      "id": "pl-22",
+      "productId": "prod-coffee-travertine",
+      "storeId": "store-stone",
+      "apartmentId": "apt-12b",
+      "roomType": "living",
+      "source": "drag_drop",
+      "actorName": "משפחת כהן",
+      "createdAt": "2026-11-28T16:40:00Z"
+    }
+  ]
+}

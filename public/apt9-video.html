@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>הדמיית וידאו · לייב יפה, דירה 9 (קומה ד׳) · myhome</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700&family=Heebo:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #fffcf8;
+        --surface: #ffffff;
+        --ink: #1f2422;
+        --muted: #555b58;
+        --border: #dfe5e1;
+        --emerald: #0f7a5c;
+        --emerald-soft: #ecf9f3;
+        --terracotta: #c2561a;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: 'Heebo', system-ui, -apple-system, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.5;
+      }
+      .top-accent {
+        height: 4px;
+        background: linear-gradient(270deg, #0f7a5c, #0e7490 55%, #d97724);
+      }
+      .wrap {
+        max-width: 980px;
+        margin: 0 auto;
+        padding: 24px 16px 48px;
+      }
+      .header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding-bottom: 18px;
+        border-bottom: 1px solid var(--border);
+      }
+      .brand {
+        font-family: 'Frank Ruhl Libre', Georgia, serif;
+        font-size: 26px;
+        font-weight: 700;
+        color: var(--emerald);
+        text-decoration: none;
+      }
+      .title-block {
+        margin-top: 22px;
+      }
+      .eyebrow {
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--terracotta);
+        letter-spacing: 0.02em;
+      }
+      h1 {
+        margin: 6px 0 6px;
+        font-family: 'Frank Ruhl Libre', Georgia, serif;
+        font-size: clamp(1.6rem, 3.6vw, 2.3rem);
+        font-weight: 500;
+        line-height: 1.2;
+      }
+      .subtitle {
+        margin: 0;
+        font-size: 14px;
+        color: var(--muted);
+      }
+      .player-card {
+        margin-top: 20px;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 14px 36px -18px rgba(15, 122, 92, 0.22);
+      }
+      video {
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        background: #0e1714;
+      }
+      .chapters {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+        gap: 8px;
+        padding: 14px 16px;
+        border-top: 1px solid var(--border);
+        background: #fafcfb;
+      }
+      .chap-btn {
+        cursor: pointer;
+        border: 1px solid var(--border);
+        background: #ffffff;
+        color: var(--ink);
+        border-radius: 10px;
+        padding: 9px 11px;
+        text-align: right;
+        font-family: inherit;
+        font-size: 12px;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        transition: border-color 0.15s, background 0.15s, color 0.15s;
+      }
+      .chap-btn:hover,
+      .chap-btn.active {
+        border-color: var(--emerald);
+        background: var(--emerald-soft);
+        color: var(--emerald);
+      }
+      .chap-time {
+        font-variant-numeric: tabular-nums;
+        font-size: 11px;
+        opacity: 0.72;
+      }
+      .actions {
+        margin-top: 18px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+      .btn-group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 11px 18px;
+        border-radius: 10px;
+        font-family: inherit;
+        font-size: 13px;
+        font-weight: 700;
+        text-decoration: none;
+        transition: opacity 0.15s, background 0.15s;
+      }
+      .btn-primary {
+        background: var(--emerald);
+        color: #ffffff;
+      }
+      .btn-primary:hover {
+        opacity: 0.92;
+      }
+      .btn-secondary {
+        background: #ffffff;
+        color: var(--ink);
+        border: 1px solid #cfd8d3;
+      }
+      .btn-secondary:hover {
+        background: #f3f7f5;
+      }
+      .specs {
+        margin-top: 22px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+        gap: 12px;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 16px;
+      }
+      .spec-label {
+        font-size: 11px;
+        color: var(--muted);
+      }
+      .spec-val {
+        margin-top: 3px;
+        font-size: 14px;
+        font-weight: 700;
+        font-variant-numeric: tabular-nums;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="top-accent"></div>
+    <main class="wrap">
+      <header class="header">
+        <a href="/" class="brand">myhome</a>
+        <a href="/" class="btn btn-secondary">חזרה לאפליקציה</a>
+      </header>
+
+      <section class="title-block">
+        <div class="eyebrow">קבוצת פירו · תוכנית מכר ראשונה · הדמיה תלת-ממדית</div>
+        <h1>לייב יפה · דירה 9 (קומה ד׳) — סרטון הדמיה</h1>
+        <p class="subtitle">
+          מעבר מתוכנית המכר המקורית למבט 3D איזומטרי, סלון ומרפסת מזרחית, מטבח שיש ופינת אוכל צפונית וסוויטת הורים.
+        </p>
+      </section>
+
+      <section class="player-card">
+        <video id="apt9Video" controls autoplay playsinline preload="auto" poster="/assets/aistudio/leib_yaffe_apt9_plan.jpg">
+          <source src="/videos/leib-yaffe-apt9.mp4" type="video/mp4" />
+          הדפדפן אינו תומך בניגון וידאו HTML5. ניתן להוריד את הקובץ ישירות מהכפתור למטה.
+        </video>
+
+        <div class="chapters" id="chapterBar">
+          <button type="button" class="chap-btn active" data-t="0">
+            <span>תוכנית מקור</span>
+            <span class="chap-time">00:00</span>
+          </button>
+          <button type="button" class="chap-btn" data-t="4.6">
+            <span>מבט 3D איזומטרי</span>
+            <span class="chap-time">00:05</span>
+          </button>
+          <button type="button" class="chap-btn" data-t="9.0">
+            <span>סלון ומרפסת</span>
+            <span class="chap-time">00:09</span>
+          </button>
+          <button type="button" class="chap-btn" data-t="13.4">
+            <span>מטבח ופינת אוכל</span>
+            <span class="chap-time">00:13</span>
+          </button>
+          <button type="button" class="chap-btn" data-t="17.8">
+            <span>סוויטת הורים</span>
+            <span class="chap-time">00:18</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="actions">
+        <div class="btn-group">
+          <a href="/videos/leib-yaffe-apt9.mp4" download="leib-yaffe-apt9-visualization.mp4" class="btn btn-primary">
+            הורד סרטון הדמיה (MP4 · HD)
+          </a>
+          <a href="/assets/aistudio/___________-_____________51b60860.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            פתח תוכנית מקור (PDF)
+          </a>
+        </div>
+      </section>
+
+      <section class="specs" aria-label="נתוני דירה 9">
+        <div>
+          <div class="spec-label">שטח דירה ומרפסות</div>
+          <div class="spec-val">כ-122 מ״ר + 12 מ״ר (2 מרפסות)</div>
+        </div>
+        <div>
+          <div class="spec-label">סלון ופינת אוכל</div>
+          <div class="spec-val">סלון 517×398 · אוכל 517×219</div>
+        </div>
+        <div>
+          <div class="spec-label">סוויטת הורים ומרפסת</div>
+          <div class="spec-val">303×440 + מרפסת 256×135</div>
+        </div>
+        <div>
+          <div class="spec-label">כיווני אוויר וחדרים</div>
+          <div class="spec-val">צפון · דרום · מזרח · 4 חדרי שינה וממ״ד</div>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const video = document.getElementById('apt9Video');
+      const buttons = Array.from(document.querySelectorAll('.chap-btn'));
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const t = Number(btn.getAttribute('data-t') || '0');
+          video.currentTime = t;
+          video.play().catch(() => {});
+        });
+      });
+      video.addEventListener('timeupdate', () => {
+        const cur = video.currentTime;
+        let activeIdx = 0;
+        buttons.forEach((btn, idx) => {
+          const t = Number(btn.getAttribute('data-t') || '0');
+          if (cur >= t - 0.15) activeIdx = idx;
+        });
+        buttons.forEach((btn, idx) => {
+          btn.classList.toggle('active', idx === activeIdx);
+        });
+      });
+    </script>
+  </body>
+</html>
